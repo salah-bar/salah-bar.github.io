@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speakers FAQ and troubleshooting</title>
+<meta name="description" content="Answers about the adhan on Amazon Echo, Google Nest, Chromecast and Sonos with Salah Bar: cost, timing, privacy, and what to do when it doesn&#x27;t play.">
+<meta property="og:site_name" content="Salah Bar">
+<meta property="og:title" content="Speakers FAQ and troubleshooting">
+<meta property="og:description" content="Answers about the adhan on Amazon Echo, Google Nest, Chromecast and Sonos with Salah Bar: cost, timing, privacy, and what to do when it doesn&#x27;t play.">
+<meta property="og:image" content="https://salah-bar.com/icon-512.png">
+<meta property="og:url" content="https://salah-bar.com/speakers/faq/">
+<link rel="canonical" href="https://salah-bar.com/speakers/faq/">
+<link rel="icon" type="image/png" href="../../icon-64.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../../"><img src="../../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
+  <nav><a href="../../#download">Download</a> <a href="../../speakers/">Speakers</a> <a href="../../privacy/">Privacy</a></nav>
+</header>
+<nav class="subnav" aria-label="Speakers guide">
+  <a href="../../speakers/">Overview</a>
+  <a href="../../speakers/alexa/">Amazon Echo</a>
+  <a href="../../speakers/wifi/">Nest, Chromecast &amp; Sonos</a>
+  <a href="../../help/google-home/">Home Assistant</a>
+  <a href="../../speakers/voice/">Voice commands</a>
+  <a href="../../speakers/devices/">Devices</a>
+  <a href="../../speakers/faq/" aria-current="page">FAQ</a>
+</nav>
+<section class="hero slim">
+  <p class="tag">Help</p>
+  <h1>Questions and troubleshooting</h1>
+  <p>Can't find your answer? Write to <a href="mailto:support@salah-bar.com" style="color:var(--gold-light)">support@salah-bar.com</a>.</p>
+</section>
+
+<main class="doc wide">
+
+<div class="tabs">
+  <input type="radio" name="faq" id="f-gen" checked><label for="f-gen">General</label>
+  <input type="radio" name="faq" id="f-alexa"><label for="f-alexa">Amazon Echo</label>
+  <input type="radio" name="faq" id="f-cast"><label for="f-cast">Nest, Chromecast &amp; Sonos</label>
+  <input type="radio" name="faq" id="f-fix"><label for="f-fix">It didn't play</label>
+
+  <div class="panel">
+    <details class="faq"><summary>Does it cost anything?</summary><div>
+      <p>No. Salah Bar, the Alexa skill and the speakers feature are free, with no ads and nothing to
+      subscribe to.</p></div></details>
+    <details class="faq"><summary>Whose prayer times does the speaker play?</summary><div>
+      <p>Your Salah Bar's, exactly: your calculation method, your country's rules (such as Diyanet's or
+      Qatar's), your minute offsets and, if you use it, your mosque's timetable. Nothing else works the
+      times out, not even Salah Bar's server, so the speaker always agrees with the app.</p></div></details>
+    <details class="faq"><summary>Which adhan does it play?</summary><div>
+      <p>The adhan you chose in Salah Bar, with Fajr's own adhan if you set one. Amazon Echo plays one of
+      Salah Bar's own recordings; your own recording on the Echo is <span class="badge soon">Coming</span>.</p></div></details>
+    <details class="faq"><summary>Can different rooms play different prayers?</summary><div>
+      <p>Yes. Every Echo and every speaker has its own prayers: Fajr only in the bedroom, all five
+      downstairs.</p></div></details>
+    <details class="faq"><summary>Does my phone need to be at home?</summary><div>
+      <p>For Amazon Echo and Home Assistant, no: Salah Bar sends a year of times ahead, and the Echos use
+      your home city even while you travel. For Cast and Sonos from a Mac, that Mac must be at home and
+      awake at prayer time.</p></div></details>
+    <details class="faq"><summary>What does Salah Bar's server know about me?</summary><div>
+      <p>Only for Alexa and Home Assistant: the adhan times, what to play, your Echos' names and prayer
+      choices, the Echos' time zone, and when each adhan last started. No city, no location, no name and no
+      e-mail. Unlinking deletes it all at once. Cast and Sonos use no server at all.
+      <a href="../../privacy/#alexa">Privacy policy</a>.</p></div></details>
+  </div>
+
+  <div class="panel">
+    <details class="faq"><summary>Why do I need a routine?</summary><div>
+      <p>Amazon doesn't let a skill start playing on an Echo by itself. Salah Bar presses its “Salah Bar
+      adhan” button at prayer time, and your routine tells that Echo to open the skill, which plays the
+      adhan. One routine per Echo, made once.</p></div></details>
+    <details class="faq"><summary>How exact is it?</summary><div>
+      <p>The routine runs in Amazon's cloud, which usually adds a few seconds. Salah Bar measures your
+      Echos' delay and presses the button that much earlier, so most adhans start on time. Each Echo's
+      line in Salah Bar shows when it really started.</p></div></details>
+    <details class="faq"><summary>My Echo announces a doorbell</summary><div>
+      <p>To Alexa, the Salah Bar adhan button is a doorbell. In the Alexa app, open it under Devices,
+      tap the gear and turn off <strong>Doorbell Press Announcements</strong>.</p></div></details>
+    <details class="faq"><summary>Can I have several Echos?</summary><div>
+      <p>Yes, as many as you like. Make the routine on each, name them with “Alexa, ask Salah Bar which
+      echo is this”, and group them if you like.</p></div></details>
+    <details class="faq"><summary>Which languages does the Echo speak?</summary><div>
+      <p>English, Arabic, German, French and Spanish. Alexa has no Turkish yet. See
+      <a href="../voice/">voice commands</a> for the skill's name in each language.</p></div></details>
+    <details class="faq"><summary>Can I use it with Amazon Kids?</summary><div>
+      <p>No. Amazon Kids profiles block skills like Salah Bar. Use the Echo with an adult profile.</p></div></details>
+    <details class="faq"><summary>How do I stop it?</summary><div>
+      <p>Say “Alexa, stop” while it plays. To stop for good, <strong>Unlink</strong> in Salah Bar
+      (Settings → Smart Home → Amazon Echo) and disable the skill in the Alexa app.</p></div></details>
+  </div>
+
+  <div class="panel">
+    <details class="faq"><summary>Salah Bar finds no speakers</summary><div>
+      <p>The Mac and the speaker must be on the same Wi-Fi network (not a guest network). On macOS,
+      allow Salah Bar in System Settings → Privacy &amp; Security → Local Network; Salah Bar's
+      <strong>Privacy Settings…</strong> button opens it.</p></div></details>
+    <details class="faq"><summary>Does the Mac have to stay awake?</summary><div>
+      <p>Yes, at prayer time. <strong>Keep this Mac awake for the adhan</strong> (on by default) stops the
+      Mac sleeping by itself while a speaker is on. A closed MacBook still sleeps.</p></div></details>
+    <details class="faq"><summary>My music didn't come back after the adhan</summary><div>
+      <p>Sonos goes back to what it was playing. Google speakers can't: start the music again.</p></div></details>
+    <details class="faq"><summary>Can I play on a speaker group?</summary><div>
+      <p>Yes. Groups from the Google Home app and Sonos groups appear in the list like a speaker.</p></div></details>
+    <details class="faq"><summary>And without a computer at home?</summary><div>
+      <p>For Google Nest, use <a href="../../help/google-home/">Home Assistant</a>. For Amazon Echo, nothing
+      at home is needed.</p></div></details>
+  </div>
+
+  <div class="panel">
+    <p>Start with <strong>Test</strong> (or <strong>Try in 2 Minutes</strong> for Echo) in Salah Bar,
+    then check these in order.</p>
+    <details class="faq"><summary>Echo: nothing played</summary><div>
+      <ol>
+        <li>In Salah Bar, the Echo section says <strong>Linked to Alexa</strong>. If not, link again.</li>
+        <li>In the Alexa app, under Devices, you see <strong>Salah Bar adhan</strong>. If not, say “Alexa,
+        discover devices”.</li>
+        <li>Each Echo has its routine: <em>When</em> Salah Bar adhan <em>is pressed</em> → <em>Skills</em>
+        → Salah Bar, <em>From</em> that Echo, and the routine is turned on.</li>
+        <li>That Echo plays this prayer (its prayers in Salah Bar).</li>
+        <li>The Echo isn't on Do Not Disturb, an Amazon Kids profile or muted.</li>
+      </ol></div></details>
+    <details class="faq"><summary>Echo: Salah Bar says “Alexa didn't take the button's signal”</summary><div>
+      <p>Alexa refused the button press. Say “Alexa, discover devices” and Try in 2 Minutes again. If
+      it still fails, Unlink in Salah Bar and link again with a new code.</p></div></details>
+    <details class="faq"><summary>Echo: it played, but late</summary><div>
+      <p>The first adhans teach Salah Bar your Echos' delay; it then starts earlier. A slow Wi-Fi or a
+      busy Echo can still make one late. Each Echo's line shows the real start time.</p></div></details>
+    <details class="faq"><summary>Echo: Salah Bar couldn't reach its Alexa server</summary><div>
+      <p>The times couldn't be sent just now, usually because the device was offline. Salah Bar tries
+      again by itself; the Echos keep the times they already have.</p></div></details>
+    <details class="faq"><summary>Cast or Sonos: a speaker “didn't play” or is “not found”</summary><div>
+      <p>The Mac couldn't reach the speaker at prayer time: the speaker was off or on another network, or
+      the Mac was asleep. Press Test to check it now.</p></div></details>
+  </div>
+</div>
+
+<div class="next-up">
+  <a href="../">← Overview</a>
+  <a href="../devices/">Devices →</a>
+</div>
+
+</main>
+
+<footer class="foot">
+  <a href="../../">Salah Bar</a> · <a href="../../speakers/">Speakers guide</a> · <a href="../../privacy/">Privacy policy</a> · <a href="mailto:support@salah-bar.com">support@salah-bar.com</a>
+</footer>
+</body>
+</html>
