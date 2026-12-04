@@ -13,7 +13,7 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="politique-de-confidentialité-de-salah-bar">Politique de
@@ -29,7 +29,8 @@ Melayu</a> · Français · <a href="ru.html">Русский</a> ·
 </p>
 <p><strong>En bref :</strong> Salah Bar n’a ni compte, ni statistiques
 d’usage, ni publicité, ni pistage, et le développeur ne reçoit jamais
-aucune de vos données, sauf les heures d’adhan que vous envoyez au
+aucune de vos données, sauf les heures d’adhan (et, si vous en
+choisissez un, votre propre enregistrement d’adhan) que vous envoyez au
 serveur de Salah Bar si vous associez un Amazon Echo (<a
 href="#alexa">détails</a>). Vos réglages, votre journal de prières et
 vos autres données restent sur vos propres appareils. Les fonctions que
@@ -148,6 +149,12 @@ choisie pour les Echo et les prières que vous avez choisies, ainsi que
 l’enregistrement d’adhan de Salah Bar à diffuser. Une année, pour que
 les Echo continuent de jouer quand votre téléphone n’est pas là. Elle
 les renvoie quand les heures changent.</li>
+<li><strong>Votre propre enregistrement d’adhan</strong>, seulement si
+vous avez choisi l’un des vôtres (Mes adhans) comme adhan pendant qu’un
+Echo est associé : le fichier audio, en MP3 ou AAC (.m4a) raccourci
+selon votre réglage (deux au plus : celui du Fajr et celui des autres
+prières). C’est ce que les Echo jouent à la place de l’enregistrement de
+Salah Bar.</li>
 <li>Si vous activez <em>Aussi sur l’Echo</em> pour une routine, ou
 utilisez <em>Lire sur l’Echo</em> : quelle sourate ou quelles douas
 diffuser (les adresses des enregistrements que l’application diffuse en
@@ -178,15 +185,17 @@ jamais de prévision ni aucune autre donnée de cycle.</li>
 application connaît (stocké sous forme de hachage à sens unique) ; les
 jetons qu’Amazon donne à la skill pour joindre votre Alexa et
 l’identifiant d’utilisateur Alexa anonyme qu’Amazon attribue à la skill
-; les heures à venir et les enregistrements des routines ; l’endroit où
-un Echo a mis en pause le Coran ou les douas, pour reprendre ; pour
-chaque Echo qui a joué, un numéro, le nom et les prières que vous lui
-avez choisis dans l’application, et une clé anonyme dérivée de
-l’identifiant d’appareil d’Amazon ; et, pour les 7 derniers jours,
-l’heure prévue de chaque adhan et l’heure à laquelle chaque Echo l’a
-lancé, pour que l’application puisse vous le montrer et que le serveur
-puisse démarrer plus tôt de votre délai habituel. Ni nom, ni adresse
-e-mail, ni enregistrement vocal, ni position, ni compte Salah Bar.</p>
+; les heures à venir et les enregistrements des routines ; vos propres
+enregistrements d’adhan, si vous en avez envoyé, servis uniquement à vos
+Echo à une adresse impossible à deviner ; l’endroit où un Echo a mis en
+pause le Coran ou les douas, pour reprendre ; pour chaque Echo qui a
+joué, un numéro, le nom et les prières que vous lui avez choisis dans
+l’application, et une clé anonyme dérivée de l’identifiant d’appareil
+d’Amazon ; et, pour les 7 derniers jours, l’heure prévue de chaque adhan
+et l’heure à laquelle chaque Echo l’a lancé, pour que l’application
+puisse vous le montrer et que le serveur puisse démarrer plus tôt de
+votre délai habituel. Ni nom, ni adresse e-mail, ni enregistrement
+vocal, ni position, ni compte Salah Bar.</p>
 <h3 id="ce-quamazon-reçoit">Ce qu’Amazon reçoit</h3>
 <p>Un bouton virtuel, « Salah Bar adhan », apparaît dans votre
 application Alexa comme une sonnette, et Salah Bar appuie dessus à
@@ -201,14 +210,16 @@ IP des requêtes) selon sa propre politique.</p>
 <h3 id="durée-de-conservation-et-suppression">Durée de conservation, et
 suppression</h3>
 <p>Les heures à venir sont remplacées à chaque mise à jour et supprimées
-une fois jouées ; les heures de lancement sont conservées 7 jours.
-<em>Dissocier</em> dans Salah Bar, ou désactiver la skill Salah Bar dans
-l’application Alexa, supprime immédiatement tout ce que le serveur
-conserve sur vous. Une liaison que l’application n’a pas mise à jour
-depuis 400 jours est supprimée automatiquement, et un appairage jamais
-terminé, après 1 jour. Pour empêcher qu’on devine des codes d’appairage,
-le serveur compte les codes erronés par adresse IP (hachée) pendant
-quelques minutes.</p>
+une fois jouées ; les heures de lancement sont conservées 7 jours. Votre
+propre enregistrement d’adhan est remplacé quand vous en envoyez un
+autre et supprimé quand vous choisissez de nouveau l’un des adhans de
+Salah Bar. <em>Dissocier</em> dans Salah Bar, ou désactiver la skill
+Salah Bar dans l’application Alexa, supprime immédiatement tout ce que
+le serveur conserve sur vous. Une liaison que l’application n’a pas mise
+à jour depuis 400 jours est supprimée automatiquement, et un appairage
+jamais terminé, après 1 jour. Pour empêcher qu’on devine des codes
+d’appairage, le serveur compte les codes erronés par adresse IP (hachée)
+pendant quelques minutes.</p>
 <h3 id="qui-peut-les-voir">Qui peut les voir</h3>
 <p>Seulement le serveur, pour diffuser l’adhan, et le développeur de
 Salah Bar lorsqu’il examine une panne. Ces données ne sont ni vendues,

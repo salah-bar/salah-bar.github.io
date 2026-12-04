@@ -13,7 +13,7 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="salah-bar-privacy-policy">Salah Bar Privacy Policy</h1>
@@ -28,13 +28,14 @@ English · <a href="tr.html">Türkçe</a> · <a href="ar.html">العربية</a
 </p>
 <p><strong>In short:</strong> Salah Bar has no accounts, no analytics,
 no ads and no tracking, and the developer never receives any of your
-data, except the adhan times you send to Salah Bar’s server if you link
-an Amazon Echo (<a href="#alexa">details</a>). Your settings, your
-prayer log and the rest of your data stay on your own devices. Features
-you choose send only what they need to the service that answers: the
-weather and Nearby mosques send your location, rounded, to the weather
-or map service; maps load images of the area shown; downloads ask for
-the files you pick. Each app’s policy below lists every one of them.</p>
+data, except the adhan times (and, if you choose one, your own adhan
+recording) you send to Salah Bar’s server if you link an Amazon Echo (<a
+href="#alexa">details</a>). Your settings, your prayer log and the rest
+of your data stay on your own devices. Features you choose send only
+what they need to the service that answers: the weather and Nearby
+mosques send your location, rounded, to the weather or map service; maps
+load images of the area shown; downloads ask for the files you pick.
+Each app’s policy below lists every one of them.</p>
 <p>This page covers every Salah Bar app. Each app’s full policy, with
 everything it does on the device and every service it can connect to, is
 here:</p>
@@ -131,6 +132,11 @@ example “Maghrib, 25 November 2026 15:22:03 UTC”), for the city you
 chose for the Echos and the prayers you chose, and which of Salah Bar’s
 adhan recordings to play. A year, so the Echos keep playing while your
 phone is away. It sends them again when the times change.</li>
+<li><strong>Your own adhan recording</strong>, only if you chose one of
+your own (My adhans) as the adhan while an Echo is linked: the audio
+file, as an MP3 or AAC (.m4a) file cut to your trim (at most two: Fajr’s
+and the other prayers’). It’s what the Echos play instead of Salah Bar’s
+recording.</li>
 <li>If you turn on <em>Also on Echo</em> for a routine, or use <em>Play
 on Echo</em>: which surah or duas to play (the addresses of the
 recordings the app streams) and when, and your Quran reciter for voice
@@ -156,13 +162,15 @@ cycle data.</li>
 <p>A random link id and a secret only your app knows (stored as a
 one-way hash); the tokens Amazon gives the skill to reach your Alexa and
 the anonymous Alexa user id Amazon assigns to the skill; the upcoming
-times and the routines’ recordings; where an Echo paused the Quran or
-duas, to resume; for each Echo that played, a number, the name and
-prayers you chose for it in the app, and an anonymous key derived from
-Amazon’s device id; and, for the last 7 days, when each adhan was due
-and when each Echo started it, so the app can show you and the server
-can start earlier by your usual delay. No name, e-mail address, voice
-recording, location or Salah Bar account.</p>
+times and the routines’ recordings; your own adhan recordings, if you
+sent any, served only to your Echos at an address that can’t be guessed;
+where an Echo paused the Quran or duas, to resume; for each Echo that
+played, a number, the name and prayers you chose for it in the app, and
+an anonymous key derived from Amazon’s device id; and, for the last 7
+days, when each adhan was due and when each Echo started it, so the app
+can show you and the server can start earlier by your usual delay. No
+name, e-mail address, voice recording, location or Salah Bar
+account.</p>
 <h3 id="what-amazon-gets">What Amazon gets</h3>
 <p>A virtual button, “Salah Bar adhan”, appears in your Alexa app as a
 doorbell, and Salah Bar presses it at each adhan time; your routine then
@@ -174,12 +182,14 @@ for Salah Bar and may keep its usual short technical logs (such as the
 IP addresses of requests) under its own policy.</p>
 <h3 id="how-long-and-deleting-it">How long, and deleting it</h3>
 <p>Upcoming times are replaced at each update and dropped once played;
-start times are kept 7 days. <em>Unlink</em> in Salah Bar, or disabling
-the Salah Bar skill in the Alexa app, deletes everything the server
-keeps about you at once. A link the app hasn’t updated for 400 days is
-deleted automatically, and a pairing never completed after 1 day. To
-stop people guessing pairing codes, the server counts wrong codes per
-(hashed) IP address for a few minutes.</p>
+start times are kept 7 days. Your own adhan recording is replaced when
+you send another and deleted when you choose one of Salah Bar’s adhans
+again. <em>Unlink</em> in Salah Bar, or disabling the Salah Bar skill in
+the Alexa app, deletes everything the server keeps about you at once. A
+link the app hasn’t updated for 400 days is deleted automatically, and a
+pairing never completed after 1 day. To stop people guessing pairing
+codes, the server counts wrong codes per (hashed) IP address for a few
+minutes.</p>
 <h3 id="who-can-see-it">Who can see it</h3>
 <p>Only the server, to play the adhan, and Salah Bar’s developer when
 looking into a fault. It is not sold, shared or used for
