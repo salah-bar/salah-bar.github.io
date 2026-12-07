@@ -13,17 +13,27 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="salah-bar-privacy-policy">Salah Bar Privacy Policy</h1>
-<p><em>Last updated: 15 November 2026</em></p>
+<p><em>Last updated: 7 December 2026</em></p>
 <p><strong>In short: Salah Bar collects nothing.</strong> There are no
 accounts, no analytics, no ads and no tracking. Your settings, your
 location and your prayer log stay on your own devices. The developer
 never receives any of your data. The one exception, off until you turn
 it on, is the weather: then your location, rounded to about 10 km, goes
 to Open-Meteo (see below).</p>
+<p><strong>Amazon Echo</strong> (Mac and iPhone; nothing is sent until
+you link an Echo in Settings → Smart Home → Amazon Echo): an Echo can’t
+take audio from your Mac or phone, so Salah Bar sends the coming adhan
+times for the city you chose for the Echos, and which adhan to play
+(your own recording, if you chose one), to Salah Bar’s own server on
+Cloudflare, which starts the adhan on your Echos through Salah Bar’s
+Alexa skill. This is the one case where the developer’s server receives
+your data. What it keeps, what Amazon gets and how to delete it: <a
+href="https://salah-bar.com/privacy/#alexa">Adhan on Amazon Echo</a>.
+<em>Unlink</em> deletes it.</p>
 <p>This policy covers Salah Bar for Mac, and Salah Bar for iPhone, iPad
 and Apple Watch (the same app, coming to the App Store).</p>
 <p>English · <a href="apple.tr.html">Türkçe</a> · <a
@@ -155,6 +165,14 @@ API Services User Data Policy</a>, including the Limited Use
 requirements: it only reads and writes its own sync file in your Drive,
 to sync your devices, and never uses it for anything else or passes it
 to anyone.</li>
+<li><strong>Speakers</strong> (Mac, off until you turn it on).
+<em>Settings → Notifications → Speakers</em> finds the Google Cast and
+Sonos speakers on your home network and plays the adhan on them. For
+each adhan the Mac offers that one audio file on your network at an
+address with a random part, and the speaker fetches it from the Mac; the
+speaker gets nothing else but the prayer’s name as the title. Nothing
+goes over the internet or to the developer. Which speakers you chose,
+and when each last played, stay on that Mac.</li>
 </ul>
 <h2 id="what-goes-over-the-internet">What goes over the internet</h2>
 <p>Salah Bar only connects to the services below, and only to do what
@@ -208,10 +226,13 @@ sent</td>
 </tr>
 <tr>
 <td><strong>mp3quran.net</strong></td>
-<td>Only when you use the Quran player, the Mushaf or Hifz mode</td>
+<td>Only when you use the Quran player, the Mushaf, Hifz mode or
+Radio</td>
 <td>Requests for the reciters list (at most once a week), for the surahs
 you play or download, and for the ayah timings that highlight the ayah
-being recited</td>
+being recited; with Radio, the stations list (at most once a week, when
+you open Radio) and the station you listen to, streamed from their own
+qurango.net</td>
 </tr>
 <tr>
 <td><strong>EveryAyah.com</strong></td>
@@ -257,6 +278,27 @@ version downloaded from GitHub, when it checks for updates (every 6
 hours, with the Sparkle updater)</td>
 <td>Requests for the adhan file (from this project’s GitHub releases),
 or for the update feed</td>
+</tr>
+<tr>
+<td><strong>The hadith library</strong> (GitHub: this project’s
+<code>hadith-data</code> release)</td>
+<td>Only when you open Hadith (More → Hadith, or Hadith… in the Mac
+menu): its list of files, at most once a week; and the selected hadith
+or a collection you choose to download</td>
+<td>Requests for those files (HadeethEnc.com’s selected hadith and
+fawazahmed0’s collections, copied to this project’s release); nothing
+about you is sent, and searching happens on your device</td>
+</tr>
+<tr>
+<td><strong>The Islamic library</strong> (GitHub: this project’s
+<code>library-data</code> release)</td>
+<td>Only when you open Library (More → Library, or Library… in the Mac
+menu): its list of books, at most once a week; and a book you choose to
+download</td>
+<td>Requests for those files (the books, copied to this project’s
+release with their rights holders’ permission); nothing about you is
+sent, and searching happens on your device. Bookmarks, notes and where
+you are in a book sync only through the sync you turned on</td>
 </tr>
 <tr>
 <td><strong>Your mosque’s website</strong> (the link you give) or
@@ -341,6 +383,13 @@ policy apply to the request; its weather data is CC BY 4.0.</p>
 GitHub Sponsors in your browser, and the link to Salah Bar for Android
 opens Google Play. What you do there is covered by their privacy
 policies; Salah Bar itself sends nothing.</p>
+<p><strong>Webhook</strong> (Mac, Settings → Advanced → Webhook) is off
+by default: when you turn it on, Salah Bar sends the prayer’s name, its
+time and iqama, the city and the Hijri date to the one address you
+enter, at prayer times, at the reminders before them and when the adhan
+starts and stops. That address must be on your own network unless you
+turn on <em>Allow internet addresses</em>; the developer never sees
+it.</p>
 <h2 id="app-store-privacy-labels">App Store privacy labels</h2>
 <p>For the App Store’s “App Privacy” section: Salah Bar tracks nothing
 and collects no data, with one optional exception: with <em>Show the

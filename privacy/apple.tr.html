@@ -13,15 +13,26 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="salah-bar-gizlilik-politikası">Salah Bar Gizlilik
 Politikası</h1>
-<p><em>Son güncelleme: 15 Kasım 2026</em></p>
+<p><em>Son güncelleme: 7 Aralık 2026</em></p>
 <p><strong>Kısaca: Salah Bar hiçbir veri toplamaz.</strong> Hesap,
 analiz, reklam ve takip yoktur. Ayarlarınız, konumunuz ve namaz kaydınız
 kendi cihazlarınızda kalır. Geliştirici hiçbir verinizi almaz.</p>
+<p><strong>Amazon Echo</strong> (Mac ve iPhone; Ayarlar → Akıllı Ev →
+Amazon Echo’da bir Echo bağlayana kadar hiçbir şey gönderilmez): Echo,
+Mac’inizden ya da telefonunuzdan ses alamaz; bu yüzden Salah Bar,
+Echo’lar için seçtiğiniz şehrin yaklaşan ezan vakitlerini ve hangi
+ezanın okunacağını (seçtiyseniz kendi kaydınızı) Salah Bar’ın
+Cloudflare’deki kendi sunucusuna gönderir; sunucu da ezanı Salah Bar’ın
+Alexa becerisiyle Echo’larınızda başlatır. Geliştiricinin sunucusunun
+verinizi aldığı tek durum budur. Neyi sakladığı, Amazon’un ne aldığı ve
+nasıl silineceği: <a
+href="https://salah-bar.com/privacy/tr.html#alexa">Amazon Echo’da
+ezan</a>. <em>Bağlantıyı kaldır</em> hepsini siler.</p>
 <p>Bu politika, Mac için Salah Bar’ı ve iPhone, iPad ve Apple Watch için
 Salah Bar’ı (aynı uygulama, App Store’a geliyor) kapsar.</p>
 <p><a href="apple.html">English</a> · Türkçe · <a
@@ -158,6 +169,14 @@ href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a>’ye uyar: Drive’ınızda yalnızca kendi
 eşitleme dosyasını, cihazlarınızı eşitlemek için okur ve yazar; onu
 başka hiçbir şey için kullanmaz ve kimseye vermez.</li>
+<li><strong>Hoparlörler</strong> (Mac, siz açana kadar kapalı).
+<em>Ayarlar → Bildirimler → Hoparlörler</em> ev ağınızdaki Google Cast
+ve Sonos hoparlörlerini bulur ve ezanı onlarda okur. Her ezan için Mac
+yalnızca o ses dosyasını ağınızda rastgele bir parça içeren bir adreste
+sunar, hoparlör de dosyayı Mac’ten alır; hoparlöre başlık olarak vaktin
+adından başka bir şey gitmez. Hiçbir şey internete ya da geliştiriciye
+gitmez. Hangi hoparlörleri seçtiğiniz ve her birinin en son ne zaman
+çaldığı o Mac’te kalır.</li>
 </ul>
 <h2 id="internete-gidenler">İnternete gidenler</h2>
 <p>Salah Bar yalnızca aşağıdaki hizmetlere, yalnızca sizin istediğiniz
@@ -211,10 +230,12 @@ ilgili hiçbir şey gönderilmez</td>
 </tr>
 <tr>
 <td><strong>mp3quran.net</strong></td>
-<td>Yalnızca Kuran oynatıcıyı, Mushaf’ı veya Hıfz modunu
+<td>Yalnızca Kuran oynatıcıyı, Mushaf’ı, Hıfz modunu veya Radyo’yu
 kullandığınızda</td>
 <td>Kâri listesi (en fazla haftada bir), çaldığınız ya da indirdiğiniz
-sureler ve okunan ayeti vurgulayan ayet zamanlamaları için istekler</td>
+sureler ve okunan ayeti vurgulayan ayet zamanlamaları için istekler;
+Radyo’da istasyon listesi (en fazla haftada bir, Radyo’yu açtığınızda)
+ve dinlediğiniz istasyon, onların kendi qurango.net sunucusundan</td>
 </tr>
 <tr>
 <td><strong>EveryAyah.com</strong></td>
@@ -259,6 +280,27 @@ indirilen Mac sürümünde güncellemeleri denetlerken (6 saatte bir,
 Sparkle güncelleyicisiyle)</td>
 <td>Ezan dosyası (bu projenin GitHub sürümlerinden) veya güncelleme
 akışı için istekler</td>
+</tr>
+<tr>
+<td><strong>Hadis kütüphanesi</strong> (GitHub: bu projenin
+<code>hadith-data</code> sürümü)</td>
+<td>Yalnızca Hadis’i açtığınızda (Daha fazla → Hadis ya da Mac menüsünde
+Hadis…): dosya listesi, en fazla haftada bir; ve indirmeyi seçtiğiniz
+seçme hadisler ya da bir kitap</td>
+<td>Bu dosyalar için istekler (HadeethEnc.com’un seçme hadisleri ve
+fawazahmed0’ın kitapları, bu projenin sürümüne kopyalanmış); sizinle
+ilgili hiçbir şey gönderilmez, arama cihazınızda yapılır</td>
+</tr>
+<tr>
+<td><strong>İslami kütüphane</strong> (GitHub: bu projenin
+<code>library-data</code> sürümü)</td>
+<td>Yalnızca Kütüphane’yi açtığınızda (Daha fazla → Kütüphane ya da Mac
+menüsünde Kütüphane…): kitap listesi, en fazla haftada bir; ve indirmeyi
+seçtiğiniz bir kitap</td>
+<td>Bu dosyalar için istekler (kitaplar, hak sahiplerinin izniyle bu
+projenin sürümüne kopyalanmış); sizinle ilgili hiçbir şey gönderilmez,
+arama cihazınızda yapılır. Yer imleri, notlar ve kitapta kaldığınız yer
+yalnızca açtığınız eşitlemeyle taşınır</td>
 </tr>
 <tr>
 <td><strong>Caminizin web sitesi</strong> (verdiğiniz bağlantı) veya
@@ -347,6 +389,12 @@ yanıtı siler. İsteğe Open-Meteo’nun koşulları ve gizlilik politikası
 uygulanır; hava durumu verileri CC BY 4.0’dır. App Store’da bu, size
 bağlı olmayan, izleme için kullanılmayan, uygulama işlevi için Yaklaşık
 Konum olarak bildirilir ve yalnızca anahtar açıkken geçerlidir.</p>
+<p><strong>Webhook</strong> (Mac, Ayarlar → Gelişmiş → Webhook)
+varsayılan olarak kapalıdır: açtığınızda Salah Bar namazın adını,
+vaktini ve ikametini, şehri ve Hicri tarihi; vakit girdiğinde, vakitten
+önceki hatırlatmalarda ve ezan başlayıp bittiğinde girdiğiniz tek adrese
+gönderir. <em>İnternet adreslerine izin ver</em> açık değilse bu adres
+kendi ağınızda olmalıdır; geliştirici onu hiç görmez.</p>
 <h2 id="app-store-gizlilik-etiketleri">App Store gizlilik
 etiketleri</h2>
 <p>App Store’un “Uygulama Gizliliği” bölümü için: Salah Bar hiçbir veri

@@ -13,16 +13,28 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="datenschutzerklärung-von-salah-bar">Datenschutzerklärung von
 Salah Bar</h1>
-<p><em>Zuletzt aktualisiert: 15. November 2026</em></p>
+<p><em>Zuletzt aktualisiert: 7. Dezember 2026</em></p>
 <p><strong>Kurz gesagt: Salah Bar sammelt nichts.</strong> Keine Konten,
 keine Analysen, keine Werbung und kein Tracking. Deine Einstellungen,
 dein Standort und dein Gebetsprotokoll bleiben auf deinen eigenen
 Geräten. Der Entwickler erhält nie etwas von deinen Daten.</p>
+<p><strong>Amazon Echo</strong> (Mac und iPhone; nichts wird gesendet,
+bis du einen Echo unter Einstellungen → Smart Home → Amazon Echo
+verknüpfst): Ein Echo kann keinen Ton von deinem Mac oder Telefon
+übernehmen, darum sendet Salah Bar die kommenden Adhan-Zeiten für die
+Stadt, die du für die Echos gewählt hast, und welcher Adhan gespielt
+wird (deine eigene Aufnahme, wenn du eine gewählt hast), an Salah Bars
+eigenen Server bei Cloudflare, der den Adhan über Salah Bars Alexa-Skill
+auf deinen Echos startet. Das ist der einzige Fall, in dem der Server
+des Entwicklers deine Daten erhält. Was er speichert, was Amazon erhält
+und wie du es löschst: <a
+href="https://salah-bar.com/privacy/de.html#alexa">Adhan auf Amazon
+Echo</a>. <em>Verknüpfung aufheben</em> löscht alles.</p>
 <p>Diese Erklärung gilt für Salah Bar für den Mac sowie für Salah Bar
 für iPhone, iPad und Apple Watch (dieselbe App, demnächst im App
 Store).</p>
@@ -170,6 +182,15 @@ API Services User Data Policy</a>, einschließlich der Anforderungen zur
 eingeschränkten Nutzung: Es liest und schreibt in deinem Drive nur seine
 eigene Sync-Datei, um deine Geräte zu synchronisieren, und nutzt sie nie
 für etwas anderes oder gibt sie an jemanden weiter.</li>
+<li><strong>Lautsprecher</strong> (Mac, aus, bis du es einschaltest).
+<em>Einstellungen → Mitteilungen → Lautsprecher</em> findet die Google
+Cast- und Sonos-Lautsprecher in deinem Heimnetz und spielt den Adhan
+darauf ab. Für jeden Adhan bietet der Mac nur diese eine Audiodatei in
+deinem Netz an, unter einer Adresse mit einem zufälligen Teil, und der
+Lautsprecher holt sie vom Mac; er bekommt sonst nur den Namen des Gebets
+als Titel. Nichts geht ins Internet oder an den Entwickler. Welche
+Lautsprecher du gewählt hast und wann jeder zuletzt gespielt hat, bleibt
+auf diesem Mac.</li>
 </ul>
 <h2 id="was-über-das-internet-geht">Was über das Internet geht</h2>
 <p>Salah Bar verbindet sich nur mit den Diensten unten, und nur, um zu
@@ -227,11 +248,14 @@ Blatt wird gesendet</td>
 </tr>
 <tr>
 <td><strong>mp3quran.net</strong></td>
-<td>Nur wenn du den Koran-Player, den Mushaf oder den Hifz-Modus
-verwendest</td>
+<td>Nur wenn du den Koran-Player, den Mushaf, den Hifz-Modus oder das
+Radio verwendest</td>
 <td>Anfragen für die Rezitatorenliste (höchstens einmal pro Woche), für
 die Suren, die du abspielst oder herunterlädst, und für die
-Ayah-Zeitmarken, die die gerade rezitierte Ayah hervorheben</td>
+Ayah-Zeitmarken, die die gerade rezitierte Ayah hervorheben; beim Radio
+die Senderliste (höchstens einmal pro Woche, wenn du das Radio öffnest)
+und der Sender, den du hörst, gestreamt von ihrem eigenen
+qurango.net</td>
 </tr>
 <tr>
 <td><strong>EveryAyah.com</strong></td>
@@ -277,6 +301,29 @@ der von GitHub heruntergeladenen Mac-Version, wenn sie nach Updates
 sucht (alle 6 Stunden, mit dem Sparkle-Updater)</td>
 <td>Anfragen für die Adhan-Datei (aus den GitHub-Releases dieses
 Projekts) oder für den Update-Feed</td>
+</tr>
+<tr>
+<td><strong>Die Hadith-Bibliothek</strong> (GitHub: das Release
+<code>hadith-data</code> dieses Projekts)</td>
+<td>Nur wenn du Hadith öffnest (Mehr → Hadith oder Hadith… im Mac-Menü):
+ihre Dateiliste, höchstens einmal pro Woche; und die ausgewählten
+Hadithe oder eine Sammlung, die du herunterladen willst</td>
+<td>Anfragen für diese Dateien (die ausgewählten Hadithe von
+HadeethEnc.com und die Sammlungen von fawazahmed0, in das Release dieses
+Projekts kopiert); nichts über dich wird gesendet, und die Suche läuft
+auf deinem Gerät</td>
+</tr>
+<tr>
+<td><strong>Die islamische Bibliothek</strong> (GitHub: das Release
+<code>library-data</code> dieses Projekts)</td>
+<td>Nur wenn du die Bibliothek öffnest (Mehr → Bibliothek oder
+Bibliothek… im Mac-Menü): ihre Bücherliste, höchstens einmal pro Woche;
+und ein Buch, das du herunterladen willst</td>
+<td>Anfragen für diese Dateien (die Bücher, mit Erlaubnis ihrer
+Rechteinhaber in das Release dieses Projekts kopiert); nichts über dich
+wird gesendet, und die Suche läuft auf deinem Gerät. Lesezeichen,
+Notizen und deine Lesestelle werden nur über die Synchronisierung
+übertragen, die du eingeschaltet hast</td>
 </tr>
 <tr>
 <td><strong>Die Website deiner Moschee</strong> (der Link, den du
@@ -370,6 +417,14 @@ Bedingungen und die Datenschutzerklärung von Open-Meteo; seine
 Wetterdaten stehen unter CC BY 4.0. Im App Store wird das als ungefährer
 Standort angegeben, nicht mit dir verknüpft, nicht zum Tracking, für
 App-Funktionalität, und nur solange der Schalter an ist.</p>
+<p>Der <strong>Webhook</strong> (Mac, Einstellungen → Erweitert →
+Webhook) ist standardmäßig aus: Schaltest du ihn ein, sendet Salah Bar
+den Namen des Gebets, seine Zeit und die Iqama, die Stadt und das
+Hidschri-Datum an die eine Adresse, die du eingibst – zu den
+Gebetszeiten, bei den Erinnerungen davor und wenn der Adhan beginnt und
+endet. Diese Adresse muss in deinem eigenen Netzwerk liegen, außer du
+schaltest <em>Internetadressen erlauben</em> ein; der Entwickler sieht
+sie nie.</p>
 <h2 id="datenschutz-labels-im-app-store">Datenschutz-Labels im App
 Store</h2>
 <p>Für den Abschnitt „Datenschutz der App“ im App Store: Salah Bar

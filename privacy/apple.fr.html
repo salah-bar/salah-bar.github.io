@@ -13,17 +13,28 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="politique-de-confidentialité-de-salah-bar">Politique de
 confidentialité de Salah Bar</h1>
-<p><em>Dernière mise à jour : 15 novembre 2026</em></p>
+<p><em>Dernière mise à jour : 7 décembre 2026</em></p>
 <p><strong>En bref : Salah Bar ne collecte rien.</strong> Pas de compte,
 pas d’analyse d’audience, pas de publicité et pas de pistage. Vos
 réglages, votre position et votre journal de prières restent sur vos
 propres appareils. Le développeur ne reçoit jamais aucune de vos
 données.</p>
+<p><strong>Amazon Echo</strong> (Mac et iPhone ; rien n’est envoyé tant
+que vous n’associez pas un Echo dans Réglages → Maison connectée →
+Amazon Echo) : un Echo ne peut pas prendre le son de votre Mac ou de
+votre téléphone, donc Salah Bar envoie les prochaines heures d’adhan de
+la ville choisie pour les Echo, et l’adhan à jouer (votre propre
+enregistrement, si vous en avez choisi un), au serveur de Salah Bar sur
+Cloudflare, qui lance l’adhan sur vos Echo par la skill Alexa de Salah
+Bar. C’est le seul cas où le serveur du développeur reçoit vos données.
+Ce qu’il conserve, ce que reçoit Amazon et comment le supprimer : <a
+href="https://salah-bar.com/privacy/fr.html#alexa">L’adhan sur Amazon
+Echo</a>. <em>Dissocier</em> supprime tout.</p>
 <p>Cette politique couvre Salah Bar pour Mac, ainsi que Salah Bar pour
 iPhone, iPad et Apple Watch (la même app, bientôt sur l’App Store).</p>
 <p><a href="apple.html">English</a> · <a href="apple.tr.html">Türkçe</a>
@@ -175,6 +186,15 @@ API Services User Data Policy</a>, y compris les exigences d’utilisation
 limitée : il ne lit et n’écrit que son propre fichier de synchronisation
 dans votre Drive, pour synchroniser vos appareils, et ne l’utilise
 jamais à autre chose ni ne le transmet à quiconque.</li>
+<li><strong>Enceintes</strong> (Mac, désactivé tant que vous ne
+l’activez pas). <em>Réglages → Notifications → Enceintes</em> trouve les
+enceintes Google Cast et Sonos de votre réseau domestique et y joue
+l’adhan. Pour chaque adhan, le Mac propose ce seul fichier audio sur
+votre réseau, à une adresse comportant une partie aléatoire, et
+l’enceinte le récupère sur le Mac ; l’enceinte ne reçoit rien d’autre
+que le nom de la prière comme titre. Rien ne passe par internet ni ne va
+au développeur. Les enceintes que vous avez choisies, et le moment où
+chacune a joué pour la dernière fois, restent sur ce Mac.</li>
 </ul>
 <h2 id="ce-qui-passe-par-internet">Ce qui passe par internet</h2>
 <p>Salah Bar ne se connecte qu’aux services ci-dessous, et seulement
@@ -232,12 +252,14 @@ ou votre feuille n’est envoyé</td>
 </tr>
 <tr>
 <td><strong>mp3quran.net</strong></td>
-<td>Seulement quand vous utilisez le lecteur du Coran, le Mushaf ou le
-mode Hifz</td>
+<td>Seulement quand vous utilisez le lecteur du Coran, le Mushaf, le
+mode Hifz ou la Radio</td>
 <td>Des requêtes pour la liste des récitateurs (au plus une fois par
 semaine), pour les sourates que vous écoutez ou téléchargez, et pour les
-minutages des versets qui surlignent le verset en cours de
-récitation</td>
+minutages des versets qui surlignent le verset en cours de récitation ;
+avec la Radio, la liste des stations (au plus une fois par semaine,
+quand vous ouvrez la Radio) et la station que vous écoutez, diffusée
+depuis leur propre qurango.net</td>
 </tr>
 <tr>
 <td><strong>EveryAyah.com</strong></td>
@@ -284,6 +306,29 @@ mises à jour (toutes les 6 heures, avec le système de mise à jour
 Sparkle)</td>
 <td>Des requêtes pour le fichier d’adhan (depuis les releases GitHub de
 ce projet), ou pour le flux de mises à jour</td>
+</tr>
+<tr>
+<td><strong>La bibliothèque de hadiths</strong> (GitHub : la release
+<code>hadith-data</code> de ce projet)</td>
+<td>Seulement quand vous ouvrez Hadith (Plus → Hadith, ou Hadith… dans
+le menu Mac) : sa liste de fichiers, au plus une fois par semaine ; et
+les hadiths choisis ou un recueil que vous décidez de télécharger</td>
+<td>Des requêtes pour ces fichiers (les hadiths choisis de
+HadeethEnc.com et les recueils de fawazahmed0, copiés dans la release de
+ce projet) ; rien vous concernant n’est envoyé, et la recherche se fait
+sur votre appareil</td>
+</tr>
+<tr>
+<td><strong>La bibliothèque islamique</strong> (GitHub : la version
+<code>library-data</code> de ce projet)</td>
+<td>Seulement quand vous ouvrez Bibliothèque (Plus → Bibliothèque, ou
+Bibliothèque… dans le menu du Mac) : sa liste de livres, au plus une
+fois par semaine ; et un livre que vous choisissez de télécharger</td>
+<td>Des requêtes pour ces fichiers (les livres, copiés dans la version
+de ce projet avec l’autorisation de leurs ayants droit) ; rien sur vous
+n’est envoyé, et la recherche se fait sur votre appareil. Les signets,
+les notes et l’endroit où vous en êtes ne passent que par la
+synchronisation que vous avez activée</td>
 </tr>
 <tr>
 <td><strong>Le site de votre mosquée</strong> (le lien que vous donnez)
@@ -381,6 +426,13 @@ météo sont sous licence CC BY 4.0. Pour l’App Store, c’est une
 Localisation approximative, non liée à vous, non utilisée pour le suivi,
 pour les Fonctionnalités de l’app, et seulement tant que l’option est
 activée.</p>
+<p>Le <strong>webhook</strong> (Mac, Réglages → Avancé → Webhook) est
+désactivé par défaut : une fois activé, Salah Bar envoie le nom de la
+prière, son heure et l’iqama, la ville et la date hégirienne à l’unique
+adresse que vous saisissez, aux heures de prière, aux rappels qui les
+précèdent et quand l’adhan commence et s’arrête. Cette adresse doit être
+sur votre propre réseau, sauf si vous activez <em>Autoriser les adresses
+internet</em> ; le développeur ne la voit jamais.</p>
 <h2 id="étiquettes-de-confidentialité-de-lapp-store">Étiquettes de
 confidentialité de l’App Store</h2>
 <p>Pour la section « Confidentialité de l’app » de l’App Store : Salah
