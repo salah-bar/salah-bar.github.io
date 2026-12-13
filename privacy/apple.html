@@ -127,7 +127,11 @@ your own iCloud account (Apple’s key-value store) so your Mac, iPhone
 and iPad share them. They go to Apple’s servers under your Apple Account
 and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy
 policy</a>; the developer has no access to them. The version downloaded
-from GitHub has no iCloud.</li>
+from GitHub has no iCloud. Your hadith bookmarks, your Library
+bookmarks, highlights, notes, sticky notes, collections and reading
+places, your favourite duas and, with <em>Keep My Imports in Google
+Drive</em> on, the list of your imported books (titles and authors) go
+the same way.</li>
 <li><strong>The sync file</strong> (every version, off until you turn it
 on). <em>Settings → Sync file</em> lets you keep a file named “Salah Bar
 sync.json” in a cloud drive of your choice (iCloud Drive, Google Drive,
@@ -140,7 +144,11 @@ khatma log, Quran bookmarks, the daily wird, the tasbih, the adhkar and
 Al-Kahf marks, the zakat sheet and, for sisters, the cycle log. Salah
 Bar only reads and writes that one file. Where it goes is between you
 and the drive you chose, under that service’s privacy policy; the
-developer never sees it.</li>
+developer never sees it. It also holds your hadith bookmarks, your
+Library bookmarks, highlights, notes, sticky notes, collections and
+reading places, your favourite duas and, with <em>Keep My Imports in
+Google Drive</em> on, the list of your imported books (titles and
+authors).</li>
 <li><strong>Google Drive</strong> (every version, off until you turn it
 on). <em>Settings → Sync → Sync with Google Drive</em> lets you sign in
 with Google instead of choosing a file. Salah Bar then asks Google for
@@ -164,7 +172,13 @@ href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a>, including the Limited Use
 requirements: it only reads and writes its own sync file in your Drive,
 to sync your devices, and never uses it for anything else or passes it
-to anyone.</li>
+to anyone. If you turn on <em>Settings → Sync → Keep My Imports in
+Google Drive</em> (off until you do), Salah Bar also keeps in the same
+hidden folder a copy of each book you imported, in its own reading
+format, with its cover, so your other devices can download it; the file
+names carry no titles, and a book over 50 MB stays on the device. Books
+from Salah Bar’s own library are never uploaded. <em>Remove My Data from
+Drive</em> deletes these books too.</li>
 <li><strong>Speakers</strong> (Mac, off until you turn it on).
 <em>Settings → Notifications → Speakers</em> finds the Google Cast and
 Sonos speakers on your home network and plays the adhan on them. For
@@ -334,7 +348,8 @@ www.googleapis.com)</td>
 <td>Only with <em>Sync with Google Drive</em> on: when you sign in, and
 at each sync</td>
 <td>Your sign-in, on Google’s own page, and the sync file described
-above, to and from your own Drive</td>
+above, to and from your own Drive; with <em>Keep My Imports in Google
+Drive</em> on, your imported books and their covers</td>
 </tr>
 <tr>
 <td><strong>Your country’s religious authority</strong>
