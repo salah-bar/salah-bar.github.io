@@ -13,32 +13,64 @@ own Google Drive.">
 <body>
 <header class="bar">
   <a class="brand" href="../"><img src="../icon-64.png" alt="" width="32" height="32"> Salah Bar</a>
-  <nav><a href="../">Home</a> <a href="../privacy/">Privacy</a></nav>
+  <nav><a href="../">Home</a> <a href="../speakers/">Speakers</a> <a href="../privacy/">Privacy</a></nav>
 </header>
 <main class="doc">
 <h1 id="salah-bar-for-android-privacy-policy">Salah Bar for Android:
 Privacy Policy</h1>
-<p><em>Last updated: 15 November 2026</em></p>
-<p><strong>In short: Salah Bar collects nothing.</strong> There are no
-accounts, no analytics, no ads and no tracking. Your settings, your
-location and your prayer log stay on your phone, unless you choose to
-sync them through your own Google Drive or a file in your own cloud
-drive (or open Nearby mosques, which asks OpenStreetMap for the mosques
-around you, or a map, which loads map images of that area). The
-developer never receives any of your data. The one exception, off until
-you turn it on, is the weather: then your location, rounded to about 10
-km, goes to Open-Meteo (see below).</p>
+<p><em>Last updated: 13 December 2026</em></p>
+<p><strong>In short: no accounts, no analytics, no ads and no
+tracking.</strong> Your settings, your location and your prayer log stay
+on your phone, unless you choose to sync them through your own Google
+Drive or a file in your own cloud drive (or open Nearby mosques, which
+asks OpenStreetMap for the mosques around you, or a map, which loads map
+images of that area). To name the district you are in, your approximate
+location, rounded to about 1 km, goes to OpenStreetMap; you can turn
+that off under Settings → Location → Show my district. The developer
+receives none of your data, except the adhan times you send to Salah
+Bar’s own server when you link an Amazon Echo or connect Google Home
+(see below). The weather is off until you turn it on: then your
+location, rounded to about 10 km, goes to Open-Meteo (see below).</p>
+<p><strong>Amazon Echo</strong> (nothing is sent until you link an Echo
+in Settings → Smart Home → Amazon Echo): an Echo can’t take audio from
+your phone, so Salah Bar sends the coming adhan times for the city you
+chose for the Echos, and which adhan to play (your own recording, if you
+chose one), to Salah Bar’s own server on Cloudflare, which starts the
+adhan on your Echos through Salah Bar’s Alexa skill. This and Google
+Home (below) are the only cases where the developer’s server receives
+your data. What it keeps, what Amazon gets and how to delete it: <a
+href="https://salah-bar.com/privacy/#alexa">Adhan on Amazon Echo</a>.
+<em>Unlink</em> deletes it.</p>
+<p><strong>Google Home through Home Assistant</strong> (nothing is sent
+until you connect it in Settings → Smart Home → Google Home): Google
+doesn’t let apps play their own sound on Nest speakers from the
+internet, so Salah Bar sends your Home Assistant’s webhook address, the
+coming adhan times for your home’s city and which adhan to play to the
+same Salah Bar server. The server keeps the address encrypted, sends
+your Home Assistant only each adhan’s time and recording, a little
+before it is due, and keeps a short log of the last sends so the app can
+show whether they arrived. The phone keeps only the address’s host name.
+<em>Remove…</em> deletes the address and the log on the server, and the
+adhan times too when no Echo is linked.</p>
+<p><strong>Speakers</strong> (off until you turn them on in Settings →
+Smart Home): Google Cast and Sonos speakers on your home network play
+the adhan, or the Quran with <em>Play on speaker</em>, from a file the
+phone serves on your network; nothing goes over the internet or to the
+developer.</p>
 <h2 id="what-stays-on-your-phone">What stays on your phone</h2>
 <ul>
 <li><strong>Your location.</strong> With your permission, Android tells
 Salah Bar your location, to calculate prayer times and the Qibla
 direction (an approximate location is enough; Nearby mosques uses your
 precise location, if you allow it, to tell which mosque is nearest). The
-calculation happens on your phone. The place name (such as “Manisa, TR”)
-and its time zone come from a list of cities built into the app, so your
-location is never sent anywhere to be named. Salah Bar keeps your last
-location on your phone so the times are right the next time it opens.
-Your location is never synced to a cloud drive.</li>
+calculation happens on your phone. The city’s name (such as “Manisa,
+TR”) and its time zone come from a list of cities built into the app. To
+add the district (“Şehzadeler, Manisa”), Salah Bar asks OpenStreetMap
+about your approximate location, rounded to about 1 km; with <em>Show my
+district</em> off (Settings → Location) your location is never sent
+anywhere to be named. Salah Bar keeps your last location on your phone
+so the times are right the next time it opens. Your location is never
+synced to a cloud drive.</li>
 <li><strong>Your watch.</strong> If you install Salah Bar on a Wear OS
 watch, your phone hands it your settings, the city on show (with its
 location) and the prayers you marked around today, so the watch can
@@ -112,22 +144,36 @@ change any of your other files in Drive. It keeps the same sync file
 described below there, <code>Salah Bar sync.json</code>, sending it
 straight from your phone to your own Google Drive over HTTPS; there is
 no Salah Bar server in between, and the developer never sees the file or
-your account. Signing in is handled by Google Play services, which keeps
-the permission; Salah Bar stores only your account’s email address on
-the phone, to show it and to sync in the background. Google’s privacy
-policy applies to your Google account and Drive. <em>Sign out</em> takes
-this phone’s data out of the file and stops syncing here; <em>Remove my
-data from Drive</em> deletes the file from your Drive (every device’s
-data in it) and takes Salah Bar’s access away. You can also remove Salah
+your account. Through Google Drive the file also holds your hadith
+bookmarks, the Library’s bookmarks, highlights, notes, sticky notes and
+reading places, your favourite duas, today’s dua counts and which adhkar
+you read. <strong>Only if you turn on <em>Keep My Imports in Google
+Drive</em></strong> (off unless you turn it on, shown only while you’re
+signed in), Salah Bar also keeps there a copy of each book you imported
+into the Library, in its own reading format (not the original file),
+with its cover, and the list of those books with their titles and
+authors, so they appear on your other devices; books from Salah Bar’s
+own library are never uploaded, and a book over 50 MB stays on the
+phone. <em>Delete Book</em> on an imported book then deletes it from
+Google Drive and from all your devices; <em>Remove Download</em> removes
+it only from this phone. Signing in is handled by Google Play services,
+which keeps the permission; Salah Bar stores only your account’s email
+address on the phone, to show it and to sync in the background. Google’s
+privacy policy applies to your Google account and Drive. <em>Sign
+out</em> takes this phone’s data out of the file and stops syncing here;
+<em>Remove my data from Drive</em> deletes Salah Bar’s files from your
+Drive (the sync file with every device’s data in it, and the books you
+keep there) and takes Salah Bar’s access away. You can also remove Salah
 Bar’s access at any time from your Google Account (Security →
 Third-party apps), and Drive → Settings → Manage apps lets you delete
 its hidden data. Salah Bar’s use and transfer to any other app of
 information received from Google APIs will adhere to the <a
 href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a>, including the Limited Use
-requirements: it only reads and writes its own sync file in your Drive,
-to sync your devices, and never uses it for anything else or passes it
-to anyone.</p>
+requirements: it only reads and writes its own files in your Drive, to
+sync your devices (and, with <em>Keep My Imports in Google Drive</em>
+on, your imported books), and never uses it for anything else or passes
+it to anyone.</p>
 <p><strong>With a file.</strong> In Settings → Sync and backup you can
 instead choose a file in a cloud drive you already use (Google Drive,
 OneDrive, Nextcloud or any app that appears in Android’s file picker).
@@ -151,7 +197,8 @@ Android’s settings.</p>
 <h2 id="what-goes-over-the-internet">What goes over the internet</h2>
 <p>Salah Bar only connects to the services below, and only for the
 feature named. None of them receives your name, your settings or an
-account, and only OpenStreetMap and the Overpass API (for Nearby
+account, and only OpenStreetMap (for your district’s name, unless you
+turn it off, and for Nearby mosques), the Overpass API (for Nearby
 mosques), OpenFreeMap (for the maps) and Open-Meteo (for the weather, if
 you turn it on) receive a location, but like any web request each sees
 your phone’s IP address.</p>
@@ -172,8 +219,10 @@ your phone’s IP address.</p>
 <tr>
 <td><strong>mp3quran.net</strong></td>
 <td>When you use the Quran tab: the list of reciters (at most once a
-week), the surahs you play or download, and ayah timings for Hifz</td>
-<td>Requests for those files</td>
+week), the surahs you play or download, and ayah timings for Hifz; with
+Radio, the stations list (at most once a week, when you open Radio) and
+the station you listen to, streamed from their own qurango.net</td>
+<td>Requests for those files and streams</td>
 </tr>
 <tr>
 <td><strong>EveryAyah.com</strong></td>
@@ -213,6 +262,26 @@ download one</td>
 <td><strong>GitHub</strong></td>
 <td>When you choose or preview an adhan from the online library</td>
 <td>A request for that adhan’s file</td>
+</tr>
+<tr>
+<td><strong>The hadith library</strong> (GitHub: this project’s
+<code>hadith-data</code> release)</td>
+<td>Only when you open Hadith (More → Hadith): its list of files, at
+most once a week; and the selected hadith or a collection you choose to
+download</td>
+<td>Requests for those files (HadeethEnc.com’s selected hadith and
+fawazahmed0’s collections, copied to this project’s release); nothing
+about you is sent, and searching happens on your phone</td>
+</tr>
+<tr>
+<td><strong>The Islamic library</strong> (GitHub: this project’s
+<code>library-data</code> release)</td>
+<td>Only when you open Library (More → Library): its list of books, at
+most once a week; and a book you choose to download</td>
+<td>Requests for those files (the books, copied to this project’s
+release with their rights holders’ permission); nothing about you is
+sent, and searching happens on your phone. Bookmarks, notes and where
+you are in a book sync only through the sync you turned on</td>
 </tr>
 <tr>
 <td><strong>Diyanet</strong> (dinhizmetleri.diyanet.gov.tr, with
@@ -274,6 +343,17 @@ href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap’s
 privacy policy</a> applies)</td>
 </tr>
 <tr>
+<td><strong>OpenStreetMap</strong> (Nominatim reverse lookup)</td>
+<td>With <em>Show my district</em> on (Settings → Location; on by
+default, turn it off there): when your automatic location moves by about
+a kilometre or the app’s language changes</td>
+<td>Your approximate location rounded to two decimals (about 1 km) and
+the app’s language, to name the district you are in (“Şehzadeler,
+Manisa”); the answer is kept on the phone (<a
+href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap’s
+privacy policy</a> applies)</td>
+</tr>
+<tr>
 <td><strong>Overpass API</strong> (overpass-api.de, a free OpenStreetMap
 search run by FOSSGIS e.V.)</td>
 <td>Only when you open Nearby mosques, on the Qibla screen, at the same
@@ -324,6 +404,18 @@ phone, is drawn by its widgets, and is left out of Android’s backup.
 Turning the switch off stops the requests and forgets the last answer.
 Open-Meteo’s terms and privacy policy apply to the request; its weather
 data is CC BY 4.0.</p>
+<p><strong>Speakers</strong> (Settings → Smart Home → Speakers) are off
+until you turn them on, on each phone. Salah Bar then finds the Google
+Cast and Sonos speakers on your home Wi-Fi (Android asks for local
+network access first) and plays the adhan on the ones you choose, or a
+surah when you tap <em>Play on speaker</em> in the Quran player. For
+each adhan the phone offers that one audio file on your network at an
+address with a random part, and the speaker fetches it from the phone;
+the speaker gets nothing else but the prayer’s name as the title (a
+surah it fetches from mp3quran.net itself). Nothing goes over the
+internet or to the developer. Which speakers you chose, and when each
+last played, stay on that phone and are left out of Android’s
+backup.</p>
 <p><strong>Automation webhook</strong> (Settings → Advanced →
 Automation) is off by default: when you turn it on, Salah Bar sends the
 prayer’s name, its time and iqama, the city and the Hijri date to the

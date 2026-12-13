@@ -18,7 +18,7 @@ own Google Drive.">
 <main class="doc">
 <h1 id="politique-de-confidentialité-de-salah-bar">Politique de
 confidentialité de Salah Bar</h1>
-<p><em>Dernière mise à jour : 26 novembre 2026</em></p>
+<p><em>Dernière mise à jour : 13 décembre 2026</em></p>
 <p class="langs">
 <a href="index.html">English</a> · <a href="tr.html">Türkçe</a> ·
 <a href="ar.html">العربية</a> · <a href="ur.html">اردو</a> ·
@@ -32,11 +32,13 @@ d’usage, ni publicité, ni pistage, et le développeur ne reçoit jamais
 aucune de vos données, sauf les heures d’adhan (et, si vous en
 choisissez un, votre propre enregistrement d’adhan) que vous envoyez au
 serveur de Salah Bar si vous associez un Amazon Echo (<a
-href="#alexa">détails</a>). Vos réglages, votre journal de prières et
-vos autres données restent sur vos propres appareils. Les fonctions que
-vous choisissez n’envoient que le nécessaire au service qui répond : la
-météo et les Mosquées à proximité envoient votre position, arrondie, au
-service de météo ou de cartes ; les cartes chargent les images de la
+href="#alexa">détails</a>), ou l’adresse de votre Home Assistant et les
+heures d’adhan si vous connectez Google Home (<a
+href="#google-home">détails</a>). Vos réglages, votre journal de prières
+et vos autres données restent sur vos propres appareils. Les fonctions
+que vous choisissez n’envoient que le nécessaire au service qui répond :
+la météo et les Mosquées à proximité envoient votre position, arrondie,
+au service de météo ou de cartes ; les cartes chargent les images de la
 zone affichée ; les téléchargements demandent les fichiers que vous
 choisissez. La politique de chaque application, ci-dessous, les liste
 tous.</p>
@@ -65,7 +67,7 @@ Google</h3>
 <code>https://www.googleapis.com/auth/drive.appdata</code>, que Google
 présente comme « Afficher, créer et supprimer ses propres données de
 configuration dans votre Google Drive ». Elle permet à Salah Bar de
-garder son propre fichier dans un dossier d’application caché de votre
+garder ses propres fichiers dans un dossier d’application caché de votre
 Drive. Salah Bar ne peut ni voir, ni ouvrir, ni modifier, ni supprimer
 aucun autre fichier de votre Drive.</li>
 <li><strong>L’adresse e-mail de votre compte Google</strong>, uniquement
@@ -77,31 +79,45 @@ vos photos, ni votre agenda, ni vos autres fichiers.</p>
 <ul>
 <li><strong>Dans votre Google Drive</strong>, dans le dossier
 d’application caché (il n’apparaît pas dans votre liste de fichiers) :
-un seul fichier, <code>Salah Bar sync.json</code>. Pour chacun de vos
+le fichier <code>Salah Bar sync.json</code>. Pour chacun de vos
 appareils, il contient le nom et la plateforme de l’appareil et vos
 données Salah Bar : réglages et villes enregistrées, journal de prières,
-jeûnes, progression et signets du Coran, wird quotidien, compteurs de
-tasbih, fiche de zakat et, si vous utilisez <em>Pour les sœurs</em>, les
-jours d’empêchement. Il ne contient jamais votre position actuelle ni
-votre mot de passe Google.</li>
+jeûnes, progression du Coran, plans de khatma et emplacements de lecture
+du Mushaf, signets du Coran et des hadiths, signets, surlignages, notes,
+notes adhésives, collections et emplacements de lecture de la
+Bibliothèque, duas favorites et compteurs de dhikr du jour, wird
+quotidien, compteurs de tasbih, fiche de zakat et, si vous utilisez
+<em>Pour les sœurs</em>, les jours d’empêchement. Il ne contient jamais
+votre position actuelle ni votre mot de passe Google.</li>
+<li><strong>Uniquement si vous activez <em>Conserver mes importations
+dans Google Drive</em></strong> (désactivé tant que vous ne l’activez
+pas) : une copie de chaque livre que vous avez importé dans la
+Bibliothèque, dans le format de lecture propre à Salah Bar (pas le
+fichier d’origine), avec sa couverture, et la liste de ces livres avec
+leurs titres et auteurs, pour qu’ils apparaissent sur vos autres
+appareils. Les livres de la bibliothèque de Salah Bar elle-même ne sont
+jamais envoyés.</li>
 <li><strong>Sur chaque appareil où vous vous connectez</strong> :
 l’adresse e-mail du compte et l’autorisation de connexion (conservée par
 les services Google Play sur Android, dans le trousseau sur Mac, iPhone
 et iPad, et avec la protection des données de Windows pour votre compte
 utilisateur sur Windows).</li>
 <li><strong>Nulle part ailleurs.</strong> La synchronisation n’utilise
-aucun serveur de Salah Bar. Le fichier va directement de votre appareil
-à votre propre Drive par une connexion chiffrée (HTTPS). Le développeur
-ne reçoit, ne voit et ne conserve jamais le fichier, votre adresse
-e-mail ni votre connexion.</li>
+aucun serveur de Salah Bar. Les fichiers vont directement de votre
+appareil à votre propre Drive par une connexion chiffrée (HTTPS). Le
+développeur ne reçoit, ne voit et ne conserve jamais les fichiers, vos
+livres, votre adresse e-mail ni votre connexion.</li>
 </ul>
 <h3 id="comment-elles-sont-utilisées">Comment elles sont utilisées</h3>
 <p>Uniquement pour synchroniser Salah Bar entre vos propres appareils :
 chaque appareil lit le fichier, y fusionne ce que vos autres appareils
-ont modifié et réécrit sa propre partie. Salah Bar n’utilise pas vos
-données Google pour la publicité, ne les vend pas, ne les utilise pas
-pour entraîner des modèles d’IA ou d’apprentissage automatique, ni pour
-évaluer une solvabilité, et personne ne les lit.</p>
+ont modifié et réécrit sa propre partie ; avec <em>Conserver mes
+importations dans Google Drive</em> activé, il envoie les livres que
+vous importez et télécharge ceux de vos autres appareils quand vous les
+ouvrez. Salah Bar n’utilise pas vos données Google pour la publicité, ne
+les vend pas, ne les utilise pas pour entraîner des modèles d’IA ou
+d’apprentissage automatique, ni pour évaluer une solvabilité, et
+personne ne les lit.</p>
 <h3 id="partage">Partage</h3>
 <p>Salah Bar ne partage ni ne transfère vos données Google à personne.
 Google les conserve dans votre propre compte, selon la <a
@@ -112,16 +128,22 @@ de Google</a>.</p>
 <li><strong>Se déconnecter</strong>, dans les réglages de
 synchronisation de Salah Bar, retire du fichier les données de cet
 appareil et arrête la synchronisation sur cet appareil.</li>
-<li><strong>Supprimer mes données de Drive</strong> supprime le fichier
-de votre Drive, avec les données de chaque appareil qu’il contient, et
+<li><strong>Supprimer mes données de Drive</strong> supprime les
+fichiers de Salah Bar de votre Drive (le fichier de synchronisation,
+avec les données de chaque appareil, et les livres que vous y gardez) et
 retire à Salah Bar l’accès à votre compte Google.</li>
+<li><strong>Supprimer le livre</strong>, sur un livre que vous avez
+importé, le supprime de Google Drive et de tous vos appareils tant que
+<em>Conserver mes importations dans Google Drive</em> est activé ;
+<em>Retirer le téléchargement</em> le retire seulement de l’appareil que
+vous utilisez.</li>
 <li>À tout moment, hors de l’application : retirez l’accès de Salah Bar
 sur <a
 href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>,
 et supprimez ses données cachées dans Google Drive sur le web →
 Paramètres → Gérer les applications → Salah Bar → Options → Supprimer
 les données d’application cachées.</li>
-<li>Désinstaller Salah Bar ne supprime pas le fichier de votre Drive ;
+<li>Désinstaller Salah Bar ne supprime pas ses fichiers de votre Drive ;
 utilisez l’un des moyens ci-dessus.</li>
 </ul>
 <h3 id="utilisation-limitée">Utilisation limitée</h3>
@@ -131,16 +153,17 @@ href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a>, y compris les exigences d’utilisation
 limitée (Limited Use).</p>
 <h2 id="alexa">L’adhan sur Amazon Echo (Alexa)</h2>
-<p>C’est la seule partie de Salah Bar qui utilise un serveur, et
-seulement si vous l’activez (Réglages → Maison connectée → Amazon Echo →
-Associer Alexa, sur Mac, iPhone ou Android). Un Echo ne peut pas
-recevoir le son de votre ordinateur ou de votre téléphone ; c’est donc
-la skill Alexa de Salah Bar et un petit serveur exploité par Salah Bar
-chez Cloudflare (Cloudflare Workers) qui lancent l’adhan sur votre Echo.
-Une petite fonction sur Amazon Web Services (EU (Ireland) et US East (N.
-Virginia) ; Alexa utilise celle de la région de votre compte) ne fait
-que transmettre à ce serveur les messages maison connectée d’Alexa, et
-ne conserve rien.</p>
+<p>Avec Google Home (<a href="#google-home">plus bas</a>), c’est la
+seule partie de Salah Bar qui utilise un serveur, et seulement si vous
+l’activez (Réglages → Maison connectée → Amazon Echo → Associer Alexa,
+sur Mac, iPhone ou Android). Un Echo ne peut pas recevoir le son de
+votre ordinateur ou de votre téléphone ; c’est donc la skill Alexa de
+Salah Bar et un petit serveur exploité par Salah Bar chez Cloudflare
+(Cloudflare Workers) qui lancent l’adhan sur votre Echo. Une petite
+fonction sur Amazon Web Services (EU (Ireland) et US East (N. Virginia)
+; Alexa utilise celle de la région de votre compte) ne fait que
+transmettre à ce serveur les messages maison connectée d’Alexa, et ne
+conserve rien.</p>
 <h3 id="ce-que-lapplication-envoie">Ce que l’application envoie</h3>
 <ul>
 <li><strong>Les heures d’adhan de l’année à venir</strong> (par exemple
@@ -224,12 +247,42 @@ pendant quelques minutes.</p>
 <p>Seulement le serveur, pour diffuser l’adhan, et le développeur de
 Salah Bar lorsqu’il examine une panne. Ces données ne sont ni vendues,
 ni partagées, ni utilisées à des fins publicitaires.</p>
+<h2 id="google-home">L’adhan sur Google Home avec Home Assistant</h2>
+<p>Google ne permet pas aux applications de jouer leur propre son sur
+les enceintes Nest depuis internet ; Salah Bar le fait donc par votre
+propre Home Assistant, et seulement si vous le connectez (Réglages →
+Maison connectée → Google Home, sur Mac, iPhone ou Android). Il utilise
+le même serveur Salah Bar que l’Echo (<a href="#alexa">ci-dessus</a>) ;
+pour le configurer : <a href="../help/google-home/">L’adhan sur Google
+Nest avec Home Assistant</a> (en anglais).</p>
+<ul>
+<li><strong>Ce que l’app envoie :</strong> l’adresse du webhook de votre
+Home Assistant ; les heures d’adhan de l’année à venir pour la ville de
+votre domicile et les prières choisies ; et l’enregistrement d’adhan de
+Salah Bar à jouer. Ni votre ville, ni votre position, ni aucun autre
+réglage.</li>
+<li><strong>Ce que le serveur garde :</strong> l’adresse du webhook,
+chiffrée (l’app n’en voit que le nom d’hôte) ; les heures à venir ; et
+un journal des derniers envois (quand chacun est parti et si Home
+Assistant a répondu), pour que l’app puisse vous montrer s’ils sont
+arrivés. L’adresse du webhook n’entre jamais dans les journaux du
+serveur.</li>
+<li><strong>Ce que reçoit votre Home Assistant :</strong> environ 20
+secondes avant chaque adhan, la prière, son heure exacte et l’adresse de
+l’enregistrement. Rien d’autre : ni ville, ni position. Votre Home
+Assistant le joue ensuite sur vos enceintes.</li>
+<li><strong>Le supprimer :</strong> si vous le retirez dans Salah Bar,
+le serveur supprime aussitôt l’adresse et le journal, et aussi les
+heures d’adhan si aucun Echo n’est associé. Rien de tout cela n’est
+vendu, partagé ni utilisé pour la publicité.</li>
+</ul>
 <h2 id="enfants">Enfants</h2>
 <p>Salah Bar n’a pas de compte et ne demande d’informations personnelles
 à personne, y compris aux enfants. Le développeur ne reçoit de données
 de personne, sauf les heures d’adhan d’un Amazon Echo associé (<a
-href="#alexa">ci-dessus</a>) ; les profils Amazon Kids ne peuvent pas
-utiliser la skill Alexa.</p>
+href="#alexa">ci-dessus</a>) ou de Google Home (<a
+href="#google-home">ci-dessus</a>) ; les profils Amazon Kids ne peuvent
+pas utiliser la skill Alexa.</p>
 <h2 id="modifications">Modifications</h2>
 <p>Si cette politique change, la nouvelle version sera publiée sur cette
 page avec une nouvelle date.</p>

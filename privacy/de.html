@@ -18,7 +18,7 @@ own Google Drive.">
 <main class="doc">
 <h1 id="datenschutzerklärung-von-salah-bar">Datenschutzerklärung von
 Salah Bar</h1>
-<p><em>Zuletzt aktualisiert: 26. November 2026</em></p>
+<p><em>Zuletzt aktualisiert: 13. Dezember 2026</em></p>
 <p class="langs">
 <a href="index.html">English</a> · <a href="tr.html">Türkçe</a> ·
 <a href="ar.html">العربية</a> · <a href="ur.html">اردو</a> ·
@@ -32,13 +32,15 @@ Analyse, keine Werbung und kein Tracking, und der Entwickler erhält
 keine deiner Daten, außer den Adhan-Zeiten (und, wenn du eine wählst,
 deiner eigenen Adhan-Aufnahme), die du an den Server von Salah Bar
 sendest, wenn du einen Amazon Echo verknüpfst (<a
-href="#alexa">Details</a>). Deine Einstellungen, dein Gebetsprotokoll
-und deine übrigen Daten bleiben auf deinen eigenen Geräten. Funktionen,
-die du wählst, senden nur das Nötige an den Dienst, der antwortet: Das
-Wetter und Moscheen in der Nähe senden deinen Standort, gerundet, an den
-Wetter- oder Kartendienst; Karten laden Bilder des gezeigten Gebiets;
-Downloads fragen die Dateien an, die du wählst. Die Erklärung jeder App
-unten listet sie alle auf.</p>
+href="#alexa">Details</a>), oder der Adresse deines Home Assistant und
+den Adhan-Zeiten, wenn du Google Home verbindest (<a
+href="#google-home">Details</a>). Deine Einstellungen, dein
+Gebetsprotokoll und deine übrigen Daten bleiben auf deinen eigenen
+Geräten. Funktionen, die du wählst, senden nur das Nötige an den Dienst,
+der antwortet: Das Wetter und Moscheen in der Nähe senden deinen
+Standort, gerundet, an den Wetter- oder Kartendienst; Karten laden
+Bilder des gezeigten Gebiets; Downloads fragen die Dateien an, die du
+wählst. Die Erklärung jeder App unten listet sie alle auf.</p>
 <p>Diese Seite gilt für alle Salah-Bar-Apps. Die vollständige Erklärung
 jeder App, mit allem, was sie auf dem Gerät tut, und jedem Dienst, den
 sie kontaktieren kann, findest du hier:</p>
@@ -62,7 +64,7 @@ anfordert</h3>
 <li><strong>Nur eine Berechtigung</strong>:
 <code>https://www.googleapis.com/auth/drive.appdata</code>, die Google
 als „Eigene Konfigurationsdaten in Ihrem Google Drive ansehen, erstellen
-und löschen“ anzeigt. Sie erlaubt Salah Bar, eine eigene Datei in einem
+und löschen“ anzeigt. Sie erlaubt Salah Bar, eigene Dateien in einem
 versteckten App-Ordner deines Drive zu halten. Salah Bar kann keine
 andere Datei in deinem Drive sehen, öffnen, ändern oder löschen.</li>
 <li><strong>Die E-Mail-Adresse deines Google-Kontos</strong>, nur um
@@ -73,32 +75,45 @@ Kontakte, Fotos, Kalender oder andere Dateien.</p>
 <h3 id="was-gespeichert-wird-und-wo">Was gespeichert wird, und wo</h3>
 <ul>
 <li><strong>In deinem Google Drive</strong>, im versteckten App-Ordner
-(er erscheint nicht in deiner Dateiliste): eine Datei,
+(er erscheint nicht in deiner Dateiliste): die Datei
 <code>Salah Bar sync.json</code>. Für jedes deiner Geräte enthält sie
 den Namen und die Plattform des Geräts und deine Salah-Bar-Daten:
 Einstellungen und gespeicherte Städte, Gebetsprotokoll, Fasten,
-Koran-Fortschritt und Lesezeichen, den täglichen Wird, Tasbih-Zähler,
-den Zakat-Rechner und, wenn du <em>Für Schwestern</em> nutzt, die Tage
-der Verhinderung. Sie enthält nie deinen aktuellen Standort oder dein
+Koran-Fortschritt, Khatma-Pläne und Lesestellen im Mushaf, Koran- und
+Hadith-Lesezeichen, die Lesezeichen, Markierungen, Notizen, Haftnotizen,
+Sammlungen und Lesestellen der Bibliothek, Dua-Favoriten und die
+heutigen Dhikr-Zähler, den täglichen Wird, Tasbih-Zähler, den
+Zakat-Rechner und, wenn du <em>Für Schwestern</em> nutzt, die Tage der
+Verhinderung. Sie enthält nie deinen aktuellen Standort oder dein
 Google-Passwort.</li>
+<li><strong>Nur wenn du <em>Meine Importe in Google Drive behalten</em>
+einschaltest</strong> (aus, solange du es nicht einschaltest): eine
+Kopie jedes Buchs, das du in die Bibliothek importiert hast, im eigenen
+Leseformat von Salah Bar (nicht die Originaldatei), mit seinem Cover,
+und die Liste dieser Bücher mit Titeln und Autoren, damit sie auf deinen
+anderen Geräten erscheinen. Bücher aus der eigenen Bibliothek von Salah
+Bar werden nie hochgeladen.</li>
 <li><strong>Auf jedem Gerät, auf dem du dich anmeldest</strong>: die
 E-Mail-Adresse des Kontos und die Anmeldeberechtigung (von den
 Google-Play-Diensten auf Android verwahrt, im Schlüsselbund auf Mac,
 iPhone und iPad und mit dem Windows-Datenschutz für dein Benutzerkonto
 auf Windows).</li>
 <li><strong>Nirgends sonst.</strong> Die Synchronisierung nutzt keinen
-Server von Salah Bar. Die Datei geht über eine verschlüsselte
+Server von Salah Bar. Die Dateien gehen über eine verschlüsselte
 (HTTPS-)Verbindung direkt von deinem Gerät in dein eigenes Drive. Der
-Entwickler erhält, sieht und speichert weder die Datei noch deine
-E-Mail-Adresse noch deine Anmeldung.</li>
+Entwickler erhält, sieht und speichert weder die Dateien noch deine
+Bücher, deine E-Mail-Adresse oder deine Anmeldung.</li>
 </ul>
 <h3 id="wie-sie-genutzt-werden">Wie sie genutzt werden</h3>
 <p>Nur, um Salah Bar zwischen deinen eigenen Geräten zu synchronisieren:
 Jedes Gerät liest die Datei, übernimmt, was deine anderen Geräte
-geändert haben, und schreibt seinen eigenen Teil zurück. Salah Bar nutzt
-deine Google-Daten nicht für Werbung, verkauft sie nicht, nutzt sie
-nicht zum Trainieren von KI- oder Machine-Learning-Modellen und nicht
-zur Bewertung der Kreditwürdigkeit, und kein Mensch liest sie.</p>
+geändert haben, und schreibt seinen eigenen Teil zurück; ist <em>Meine
+Importe in Google Drive behalten</em> eingeschaltet, lädt es die Bücher
+hoch, die du importierst, und lädt die Bücher deiner anderen Geräte
+herunter, wenn du sie öffnest. Salah Bar nutzt deine Google-Daten nicht
+für Werbung, verkauft sie nicht, nutzt sie nicht zum Trainieren von KI-
+oder Machine-Learning-Modellen und nicht zur Bewertung der
+Kreditwürdigkeit, und kein Mensch liest sie.</p>
 <h3 id="weitergabe">Weitergabe</h3>
 <p>Salah Bar gibt deine Google-Daten an niemanden weiter und überträgt
 sie an niemanden. Google speichert sie in deinem eigenen Konto, gemäß
@@ -109,17 +124,23 @@ von Google</a>.</p>
 <li><strong>Abmelden</strong> in den Sync-Einstellungen von Salah Bar
 nimmt die Daten dieses Geräts aus der Datei und beendet die
 Synchronisierung auf diesem Gerät.</li>
-<li><strong>Meine Daten aus Drive entfernen</strong> löscht die Datei
-aus deinem Drive, mit den Daten aller Geräte darin, und entzieht Salah
-Bar den Zugriff auf dein Google-Konto.</li>
+<li><strong>Meine Daten aus Drive entfernen</strong> löscht die Dateien
+von Salah Bar aus deinem Drive (die Sync-Datei mit den Daten aller
+Geräte darin und alle Bücher, die du dort aufbewahrst) und entzieht
+Salah Bar den Zugriff auf dein Google-Konto.</li>
+<li><strong>Buch löschen</strong> bei einem Buch, das du importiert
+hast, löscht es aus Google Drive und von allen deinen Geräten, solange
+<em>Meine Importe in Google Drive behalten</em> eingeschaltet ist;
+<em>Download entfernen</em> entfernt es nur von dem Gerät, das du gerade
+nutzt.</li>
 <li>Jederzeit, außerhalb der App: Entferne den Zugriff von Salah Bar
 unter <a
 href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>
 und lösche die versteckten Daten in Google Drive im Web → Einstellungen
 → Apps verwalten → Salah Bar → Optionen → Versteckte App-Daten
 löschen.</li>
-<li>Wenn du Salah Bar deinstallierst, bleibt die Datei in deinem Drive;
-nutze einen der Wege oben.</li>
+<li>Wenn du Salah Bar deinstallierst, bleiben seine Dateien in deinem
+Drive; nutze einen der Wege oben.</li>
 </ul>
 <h3 id="eingeschränkte-nutzung">Eingeschränkte Nutzung</h3>
 <p>Die Nutzung von Informationen, die Salah Bar von Google-APIs erhält,
@@ -128,16 +149,17 @@ href="https://developers.google.com/terms/api-services-user-data-policy">Google
 API Services User Data Policy</a> entsprechen, einschließlich der
 Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
 <h2 id="alexa">Adhan auf Amazon Echo (Alexa)</h2>
-<p>Dies ist der einzige Teil von Salah Bar, der einen Server nutzt, und
-nur, wenn du ihn einschaltest (Einstellungen → Smart Home → Amazon Echo
-→ Mit Alexa verknüpfen, auf Mac, iPhone oder Android). Ein Echo kann
-keinen Ton von deinem Computer oder Telefon übernehmen, deshalb starten
-der Alexa-Skill von Salah Bar und ein kleiner Server, den Salah Bar bei
-Cloudflare (Cloudflare Workers) betreibt, den Adhan auf deinem Echo.
-Eine kleine Funktion bei Amazon Web Services (EU (Ireland) und US East
-(N. Virginia); Alexa nutzt die für die Region deines Kontos) leitet nur
-die Smart-Home-Nachrichten von Alexa an diesen Server weiter und
-speichert nichts.</p>
+<p>Dies und Google Home (<a href="#google-home">unten</a>) sind die
+einzigen Teile von Salah Bar, die einen Server nutzen, und nur, wenn du
+ihn einschaltest (Einstellungen → Smart Home → Amazon Echo → Mit Alexa
+verknüpfen, auf Mac, iPhone oder Android). Ein Echo kann keinen Ton von
+deinem Computer oder Telefon übernehmen, deshalb starten der Alexa-Skill
+von Salah Bar und ein kleiner Server, den Salah Bar bei Cloudflare
+(Cloudflare Workers) betreibt, den Adhan auf deinem Echo. Eine kleine
+Funktion bei Amazon Web Services (EU (Ireland) und US East (N.
+Virginia); Alexa nutzt die für die Region deines Kontos) leitet nur die
+Smart-Home-Nachrichten von Alexa an diesen Server weiter und speichert
+nichts.</p>
 <h3 id="was-die-app-sendet">Was die App sendet</h3>
 <ul>
 <li><strong>Die Adhan-Zeiten für das kommende Jahr</strong> (zum
@@ -218,12 +240,41 @@ Server falsche Codes pro (gehashter) IP-Adresse für einige Minuten.</p>
 <p>Nur der Server, um den Adhan abzuspielen, und der Entwickler von
 Salah Bar, wenn er einem Fehler nachgeht. Es wird nicht verkauft,
 weitergegeben oder für Werbung genutzt.</p>
+<h2 id="google-home">Adhan auf Google Home über Home Assistant</h2>
+<p>Google lässt Apps keinen eigenen Ton über das Internet auf
+Nest-Lautsprechern abspielen, deshalb macht Salah Bar das über dein
+eigenes Home Assistant, und nur, wenn du es verbindest (Einstellungen →
+Smart Home → Google Home, auf Mac, iPhone oder Android). Es nutzt
+denselben Salah-Bar-Server wie der Echo (<a href="#alexa">oben</a>); so
+richtest du es ein: <a href="../help/google-home/">Adhan auf Google Nest
+mit Home Assistant</a> (auf Englisch).</p>
+<ul>
+<li><strong>Was die App sendet:</strong> die Webhook-Adresse deines Home
+Assistant; die Adhan-Zeiten des kommenden Jahres für die Stadt deines
+Zuhauses und die gewählten Gebete; und welche Adhan-Aufnahme von Salah
+Bar gespielt wird. Nicht deine Stadt, deinen Standort oder eine andere
+Einstellung.</li>
+<li><strong>Was der Server speichert:</strong> die Webhook-Adresse,
+verschlüsselt (der App wird nur ihr Hostname gezeigt); die kommenden
+Zeiten; und ein Protokoll der letzten Sendungen (wann jede ging und ob
+Home Assistant antwortete), damit die App dir zeigen kann, ob sie
+ankamen. Die Webhook-Adresse kommt nie in die Logs des Servers.</li>
+<li><strong>Was dein Home Assistant bekommt:</strong> etwa 20 Sekunden
+vor jedem Adhan das Gebet, seine genaue Zeit und die Adresse der
+Aufnahme. Sonst nichts: keine Stadt, kein Standort. Dein Home Assistant
+spielt sie dann auf deinen Lautsprechern.</li>
+<li><strong>Löschen:</strong> Entfernst du es in Salah Bar, löscht der
+Server die Adresse und das Protokoll sofort, und die Adhan-Zeiten auch,
+wenn kein Echo verknüpft ist. Nichts davon wird verkauft, weitergegeben
+oder für Werbung genutzt.</li>
+</ul>
 <h2 id="kinder">Kinder</h2>
 <p>Salah Bar hat keine Konten und fragt niemanden, auch keine Kinder,
 nach persönlichen Informationen. Der Entwickler erhält von niemandem
 Daten, außer den Adhan-Zeiten eines verknüpften Amazon Echo (<a
-href="#alexa">oben</a>); Amazon-Kids-Profile können den Alexa-Skill
-nicht nutzen.</p>
+href="#alexa">oben</a>) oder von Google Home (<a
+href="#google-home">oben</a>); Amazon-Kids-Profile können den
+Alexa-Skill nicht nutzen.</p>
 <h2 id="änderungen">Änderungen</h2>
 <p>Wenn sich diese Erklärung ändert, wird die neue Fassung auf dieser
 Seite mit neuem Datum veröffentlicht.</p>
