@@ -21,9 +21,10 @@ Politikası</h1>
 <p><em>Son güncelleme: 13 Aralık 2026</em></p>
 <p><strong>Kısaca: hesap, analiz, reklam ve takip yoktur.</strong>
 Ayarlarınız, konumunuz ve namaz kaydınız kendi cihazlarınızda kalır.
-Geliştirici verilerinizin hiçbirini almaz; tek istisna, bir Amazon Echo
-bağlarsanız Salah Bar’ın kendi sunucusuna gönderdiğiniz ezan
-vakitleridir (aşağıda).</p>
+Geliştirici verilerinizin hiçbirini almaz; istisnalar, bir Amazon Echo
+bağlarsanız Salah Bar’ın kendi sunucusuna gönderdiğiniz ezan vakitleri
+ile Google Home’u bağlarsanız gönderdiğiniz Home Assistant adresi ve
+ezan vakitleridir (aşağıda).</p>
 <p><strong>Amazon Echo</strong> (Mac ve iPhone; Ayarlar → Akıllı Ev →
 Amazon Echo’da bir Echo bağlayana kadar hiçbir şey gönderilmez): Echo,
 Mac’inizden ya da telefonunuzdan ses alamaz; bu yüzden Salah Bar,
@@ -31,10 +32,24 @@ Echo’lar için seçtiğiniz şehrin yaklaşan ezan vakitlerini ve hangi
 ezanın okunacağını (seçtiyseniz kendi kaydınızı) Salah Bar’ın
 Cloudflare’deki kendi sunucusuna gönderir; sunucu da ezanı Salah Bar’ın
 Alexa becerisiyle Echo’larınızda başlatır. Geliştiricinin sunucusunun
-verinizi aldığı tek durum budur. Neyi sakladığı, Amazon’un ne aldığı ve
-nasıl silineceği: <a
+verinizi aldığı tek durumlar bu ve Google Home’dur (aşağıda). Neyi
+sakladığı, Amazon’un ne aldığı ve nasıl silineceği: <a
 href="https://salah-bar.com/privacy/tr.html#alexa">Amazon Echo’da
 ezan</a>. <em>Bağlantıyı kaldır</em> hepsini siler.</p>
+<p><strong>Home Assistant ile Google Home</strong> (Mac ve iPhone;
+Ayarlar → Akıllı Ev → Google Home’da bağlayana kadar hiçbir şey
+gönderilmez): Google, uygulamaların Nest hoparlörlerde internetten kendi
+seslerini çalmasına izin vermez; bu yüzden Salah Bar, Home
+Assistant’ınızın webhook adresini, evinizin şehri için yaklaşan ezan
+vakitlerini ve hangi ezanın okunacağını aynı Salah Bar sunucusuna
+gönderir. Sunucu adresi şifreli saklar, Home Assistant’ınıza her ezandan
+biraz önce yalnızca o ezanın vaktini ve kaydını gönderir ve uygulama
+ulaşıp ulaşmadıklarını gösterebilsin diye son gönderimlerin kısa bir
+kaydını tutar. Uygulama adresin yalnızca sunucu adını saklar.
+Ayrıntılar: <a
+href="https://salah-bar.com/privacy/tr.html#google-home">Home Assistant
+ile Google Home’da ezan</a>. <em>Kaldır…</em> sunucudaki adresi ve kaydı
+siler; bağlı bir Echo yoksa ezan vakitlerini de.</p>
 <p>Bu politika, Mac için Salah Bar’ı ve iPhone, iPad ve Apple Watch için
 Salah Bar’ı (aynı uygulama, App Store’a geliyor) kapsar.</p>
 <p><a href="apple.html">English</a> · Türkçe · <a
@@ -423,9 +438,9 @@ erişimi yalnızca cihazda, yukarıda anlatıldığı gibi kullanılır; asla
 sizinle ilişkilendirilmez ve geliştiriciye gönderilmez.</p>
 <h2 id="çocuklar">Çocuklar</h2>
 <p>Salah Bar’da hesap yoktur ve çocuklar dahil hiç kimseden kişisel
-bilgi istemez. Geliştirici, bağlı bir Amazon Echo’nun ezan vakitleri
-dışında hiç kimseden veri almaz; Amazon Kids profilleri Alexa becerisini
-kullanamaz.</p>
+bilgi istemez. Geliştirici, bağlı bir Amazon Echo’nun veya Google
+Home’un ezan vakitleri dışında hiç kimseden veri almaz; Amazon Kids
+profilleri Alexa becerisini kullanamaz.</p>
 <h2 id="değişiklikler">Değişiklikler</h2>
 <p>Bu politika değişirse yeni sürümü, yeni bir tarihle bu sayfada
 yayımlanır.</p>

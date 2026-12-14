@@ -23,18 +23,34 @@ Salah Bar</h1>
 rastreo.</strong> Tus ajustes, tu ubicación y tu registro de oraciones
 se quedan en tus propios dispositivos. El desarrollador no recibe
 ninguno de tus datos, salvo las horas del adhan que envías al servidor
-propio de Salah Bar si vinculas un Amazon Echo (abajo).</p>
+propio de Salah Bar si vinculas un Amazon Echo, y la dirección de tu
+Home Assistant y las horas del adhan si conectas Google Home
+(abajo).</p>
 <p><strong>Amazon Echo</strong> (Mac e iPhone; no se envía nada hasta
 que vinculas un Echo en Ajustes → Hogar inteligente → Amazon Echo): un
 Echo no puede tomar el audio de tu Mac o tu teléfono, así que Salah Bar
 envía las próximas horas del adhan de la ciudad que elegiste para los
 Echo, y qué adhan reproducir (tu propia grabación, si elegiste una), al
 servidor propio de Salah Bar en Cloudflare, que inicia el adhan en tus
-Echo mediante la skill de Alexa de Salah Bar. Es el único caso en que el
-servidor del desarrollador recibe tus datos. Qué guarda, qué recibe
-Amazon y cómo borrarlo: <a
+Echo mediante la skill de Alexa de Salah Bar. Solo en este caso y con
+Google Home (abajo) recibe tus datos el servidor del desarrollador. Qué
+guarda, qué recibe Amazon y cómo borrarlo: <a
 href="https://salah-bar.com/privacy/es.html#alexa">El adhan en Amazon
 Echo</a>. <em>Desvincular</em> lo borra todo.</p>
+<p><strong>Google Home con Home Assistant</strong> (Mac e iPhone; no se
+envía nada hasta que lo conectas en Ajustes → Hogar inteligente → Google
+Home): Google no deja que las apps reproduzcan su propio sonido en los
+altavoces Nest desde internet, así que Salah Bar envía la dirección del
+webhook de tu Home Assistant, las próximas horas del adhan de la ciudad
+de tu casa y qué adhan reproducir al mismo servidor de Salah Bar. El
+servidor guarda la dirección cifrada, envía a tu Home Assistant solo la
+hora y la grabación de cada adhan poco antes de que toque, y guarda un
+breve registro de los últimos envíos para que la app pueda mostrar si
+llegaron. La app guarda solo el nombre del host de la dirección. Más: <a
+href="https://salah-bar.com/privacy/es.html#google-home">El adhan en
+Google Home con Home Assistant</a>. Si lo quitas en Salah Bar, el
+servidor borra la dirección y el registro, y también las horas del adhan
+si no hay ningún Echo vinculado.</p>
 <p>Esta política cubre Salah Bar para Mac, y Salah Bar para iPhone, iPad
 y Apple Watch (la misma app, próximamente en el App Store).</p>
 <p><a href="apple.html">English</a> · <a href="apple.tr.html">Türkçe</a>
@@ -446,8 +462,8 @@ desarrollador.</p>
 <h2 id="niños">Niños</h2>
 <p>Salah Bar no tiene cuentas y no pide información personal a nadie,
 tampoco a menores. El desarrollador no recibe datos de nadie, salvo las
-horas del adhan de un Amazon Echo vinculado; los perfiles de Amazon Kids
-no pueden usar la skill de Alexa.</p>
+horas del adhan de un Amazon Echo vinculado o de Google Home; los
+perfiles de Amazon Kids no pueden usar la skill de Alexa.</p>
 <h2 id="cambios">Cambios</h2>
 <p>Si esta política cambia, la nueva versión se publicará en esta página
 con una nueva fecha.</p>

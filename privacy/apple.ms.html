@@ -22,18 +22,33 @@ own Google Drive.">
 penjejakan.</strong> Tetapan anda, lokasi anda dan log solat anda kekal
 di peranti anda sendiri. Pembangun tidak menerima sebarang data anda,
 kecuali waktu azan yang anda hantar ke pelayan Salah Bar sendiri jika
-anda memautkan Amazon Echo (di bawah).</p>
+anda memautkan Amazon Echo, serta alamat Home Assistant anda dan waktu
+azan jika anda menyambungkan Google Home (di bawah).</p>
 <p><strong>Amazon Echo</strong> (Mac dan iPhone; tiada apa yang dihantar
 sehingga anda memautkan Echo di Tetapan → Rumah Pintar → Amazon Echo):
 Echo tidak boleh mengambil audio daripada Mac atau telefon anda, jadi
 Salah Bar menghantar waktu azan akan datang bagi bandar yang anda pilih
 untuk Echo, dan azan mana yang dimainkan (rakaman anda sendiri, jika
 anda memilihnya), ke pelayan Salah Bar sendiri di Cloudflare, yang
-memulakan azan pada Echo anda melalui kemahiran Alexa Salah Bar. Inilah
-satu-satunya keadaan pelayan pembangun menerima data anda. Apa yang
-disimpannya, apa yang diterima Amazon dan cara memadamnya: <a
-href="https://salah-bar.com/privacy/#alexa">Adhan on Amazon Echo</a>.
-<em>Nyahpaut</em> memadam semuanya.</p>
+memulakan azan pada Echo anda melalui kemahiran Alexa Salah Bar. Hanya
+dalam keadaan ini dan dengan Google Home (di bawah) pelayan pembangun
+menerima data anda. Apa yang disimpannya, apa yang diterima Amazon dan
+cara memadamnya: <a href="https://salah-bar.com/privacy/#alexa">Adhan on
+Amazon Echo</a>. <em>Nyahpaut</em> memadam semuanya.</p>
+<p><strong>Google Home melalui Home Assistant</strong> (Mac dan iPhone;
+tiada apa yang dihantar sehingga anda menyambungkannya di Tetapan →
+Rumah Pintar → Google Home): Google tidak membenarkan apl memainkan
+bunyinya sendiri pada pembesar suara Nest dari internet, jadi Salah Bar
+menghantar alamat webhook Home Assistant anda, waktu azan akan datang
+bagi bandar rumah anda dan azan mana yang dimainkan ke pelayan Salah Bar
+yang sama. Pelayan menyimpan alamat itu secara tersulit, menghantar
+kepada Home Assistant anda hanya waktu dan rakaman setiap azan sejurus
+sebelum tiba waktunya, dan menyimpan log ringkas penghantaran terakhir
+supaya apl dapat menunjukkan sama ada ia sampai. Apl hanya menyimpan
+nama hos alamat itu. Lagi: <a
+href="https://salah-bar.com/privacy/#google-home">Adhan on Google
+Home</a>. Jika anda mengalih keluarnya dalam Salah Bar, alamat dan log
+di pelayan dipadam, dan juga waktu azan jika tiada Echo dipautkan.</p>
 <p>Dasar ini merangkumi Salah Bar untuk Mac, dan Salah Bar untuk iPhone,
 iPad dan Apple Watch (aplikasi yang sama, akan tiba di App Store).</p>
 <p><a href="apple.html">English</a> · <a href="apple.tr.html">Türkçe</a>
@@ -444,8 +459,8 @@ pembangun.</p>
 <h2 id="kanak-kanak">Kanak-kanak</h2>
 <p>Salah Bar tiada akaun dan tidak meminta maklumat peribadi daripada
 sesiapa, termasuk kanak-kanak. Pembangun tidak menerima data daripada
-sesiapa, selain waktu azan Amazon Echo yang dipautkan; profil Amazon
-Kids tidak boleh menggunakan skill Alexa.</p>
+sesiapa, selain waktu azan Amazon Echo yang dipautkan atau Google Home;
+profil Amazon Kids tidak boleh menggunakan skill Alexa.</p>
 <h2 id="perubahan">Perubahan</h2>
 <p>Jika dasar ini berubah, versi baharu akan diterbitkan di halaman ini
 dengan tarikh baharu.</p>

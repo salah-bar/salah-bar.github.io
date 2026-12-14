@@ -23,8 +23,9 @@ Salah Bar</h1>
 kein Tracking.</strong> Deine Einstellungen, dein Standort und dein
 Gebetsprotokoll bleiben auf deinen eigenen Geräten. Der Entwickler
 erhält nichts von deinen Daten, außer den Adhan-Zeiten, die du an Salah
-Bars eigenen Server sendest, wenn du einen Amazon Echo verknüpfst
-(unten).</p>
+Bars eigenen Server sendest, wenn du einen Amazon Echo verknüpfst, und
+der Adresse deines Home Assistant und den Adhan-Zeiten, wenn du Google
+Home verbindest (unten).</p>
 <p><strong>Amazon Echo</strong> (Mac und iPhone; nichts wird gesendet,
 bis du einen Echo unter Einstellungen → Smart Home → Amazon Echo
 verknüpfst): Ein Echo kann keinen Ton von deinem Mac oder Telefon
@@ -32,11 +33,26 @@ verknüpfst): Ein Echo kann keinen Ton von deinem Mac oder Telefon
 Stadt, die du für die Echos gewählt hast, und welcher Adhan gespielt
 wird (deine eigene Aufnahme, wenn du eine gewählt hast), an Salah Bars
 eigenen Server bei Cloudflare, der den Adhan über Salah Bars Alexa-Skill
-auf deinen Echos startet. Das ist der einzige Fall, in dem der Server
-des Entwicklers deine Daten erhält. Was er speichert, was Amazon erhält
-und wie du es löschst: <a
+auf deinen Echos startet. Nur in diesem Fall und bei Google Home (unten)
+erhält der Server des Entwicklers deine Daten. Was er speichert, was
+Amazon erhält und wie du es löschst: <a
 href="https://salah-bar.com/privacy/de.html#alexa">Adhan auf Amazon
 Echo</a>. <em>Verknüpfung aufheben</em> löscht alles.</p>
+<p><strong>Google Home über Home Assistant</strong> (Mac und iPhone;
+nichts wird gesendet, bis du es unter Einstellungen → Smart Home →
+Google Home verbindest): Google lässt Apps keinen eigenen Ton über das
+Internet auf Nest-Lautsprechern abspielen, darum sendet Salah Bar die
+Webhook-Adresse deines Home Assistant, die kommenden Adhan-Zeiten für
+die Stadt deines Zuhauses und welcher Adhan gespielt wird an denselben
+Salah-Bar-Server. Der Server speichert die Adresse verschlüsselt, sendet
+deinem Home Assistant kurz vor jedem Adhan nur dessen Zeit und Aufnahme
+und führt ein kurzes Protokoll der letzten Sendungen, damit die App
+zeigen kann, ob sie ankamen. Die App behält von der Adresse nur den
+Hostnamen. Mehr: <a
+href="https://salah-bar.com/privacy/de.html#google-home">Adhan auf
+Google Home über Home Assistant</a>. Entfernst du es in Salah Bar,
+löscht der Server die Adresse und das Protokoll, und die Adhan-Zeiten
+auch, wenn kein Echo verknüpft ist.</p>
 <p>Diese Erklärung gilt für Salah Bar für den Mac sowie für Salah Bar
 für iPhone, iPad und Apple Watch (dieselbe App, demnächst im App
 Store).</p>
@@ -455,8 +471,9 @@ gesendet.</p>
 <h2 id="kinder">Kinder</h2>
 <p>Salah Bar hat keine Konten und fragt niemanden, auch keine Kinder,
 nach persönlichen Informationen. Der Entwickler erhält von niemandem
-Daten, außer den Adhan-Zeiten eines verknüpften Amazon Echo;
-Amazon-Kids-Profile können den Alexa-Skill nicht nutzen.</p>
+Daten, außer den Adhan-Zeiten eines verknüpften Amazon Echo oder von
+Google Home; Amazon-Kids-Profile können den Alexa-Skill nicht
+nutzen.</p>
 <h2 id="änderungen">Änderungen</h2>
 <p>Wenn sich diese Erklärung ändert, wird die neue Fassung mit einem
 neuen Datum auf dieser Seite veröffentlicht.</p>
